@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-30T14:54:19.000000Z",
+    "updated": "2026-12-02T01:35:33.000000Z",
     "forras": "Teslascope publikus API (teslascope.com/api/software)",
     "megjegyzes": "Automatikusan frissül GitHub Actions cron-nal (naponta). A flotta-adatok (darab, %) a Teslascope közösségi flottájából származnak; az európai/magyar rollout ettől eltérhet."
   },
@@ -10,23 +10,24 @@
     "fsd": null,
     "fsd_hw3": null,
     "fsd_hw4": null,
-    "flotta_db": 42,
-    "flotta_osszes": 2970,
-    "flotta_pct": 1.4,
+    "flotta_db": 63,
+    "flotta_osszes": 2966,
+    "flotta_pct": 2.1,
     "rollout": {
-      "teljes": 15,
-      "elérhető": 1,
-      "letöltés": 1,
+      "teljes": 64,
+      "elérhető": 3,
+      "letöltés": 2,
       "telepítés": 0
     },
     "orszagok": [
       "USA",
-      "Németország",
-      "Svájc",
-      "Franciaország",
       "Egyesült Királyság",
-      "Tajvan",
+      "Németország",
+      "Franciaország",
+      "Svájc",
       "Spanyolország",
+      "Tajvan",
+      "Thaiföld",
       "Szlovákia",
       "Kanada",
       "Norvégia",
@@ -60,12 +61,12 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 528,
-      "flotta_osszes": 2970,
-      "flotta_pct": 17.8,
+      "flotta_db": 531,
+      "flotta_osszes": 2966,
+      "flotta_pct": 17.9,
       "rollout": {
-        "teljes": 34,
-        "elérhető": 4,
+        "teljes": 26,
+        "elérhető": 1,
         "letöltés": 2,
         "telepítés": 0
       },
@@ -73,32 +74,33 @@
         "USA",
         "Egyesült Királyság",
         "Kanada",
-        "Németország",
         "Franciaország",
+        "Németország",
         "Svájc",
-        "Hollandia",
         "Dánia",
+        "Hollandia",
         "Ausztria",
         "Spanyolország",
         "Norvégia",
-        "Belgium",
         "Tajvan",
-        "Ukrajna",
-        "Csehország",
+        "Belgium",
         "Magyarország",
+        "Csehország",
         "Lengyelország",
         "Olaszország",
+        "Ukrajna",
         "Svédország",
         "Bulgaria",
+        "Törökország",
         "Iceland",
         "Mexikó",
-        "Írország",
         "Szlovákia",
+        "Írország",
         "Izrael",
-        "Törökország",
         "Malajzia",
         "Lithuania",
-        "Hongkong"
+        "Hongkong",
+        "Portugal"
       ],
       "features": [
         {
@@ -175,11 +177,11 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 46,
-      "flotta_osszes": 2970,
-      "flotta_pct": 1.5,
+      "flotta_db": 47,
+      "flotta_osszes": 2966,
+      "flotta_pct": 1.6,
       "rollout": {
-        "teljes": 7,
+        "teljes": 6,
         "elérhető": 1,
         "letöltés": 0,
         "telepítés": 0
@@ -188,8 +190,8 @@
         "Hollandia",
         "Csehország",
         "Dánia",
-        "Olaszország",
         "Belgium",
+        "Olaszország",
         "Szlovákia",
         "Finnország",
         "Lithuania",
@@ -232,7 +234,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 1.4,
       "rollout": {
         "teljes": 1,
@@ -270,7 +272,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -289,7 +291,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 1.0,
       "rollout": {
         "teljes": 0,
@@ -304,13 +306,32 @@
       "feature_cimek": []
     },
     {
+      "version": "2026.38.6.6",
+      "datum": "2026-12-01",
+      "fsd": null,
+      "fsd_hw3": null,
+      "fsd_hw4": null,
+      "flotta_db": 0,
+      "flotta_osszes": 2966,
+      "flotta_pct": 0.0,
+      "rollout": {
+        "teljes": 0,
+        "elérhető": 0,
+        "letöltés": 0,
+        "telepítés": 0
+      },
+      "orszagok": [],
+      "features": [],
+      "feature_cimek": []
+    },
+    {
       "version": "2026.38.6.1",
       "datum": "2026-10-29",
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 137,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 4.6,
       "rollout": {
         "teljes": 8,
@@ -341,11 +362,11 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 351,
-      "flotta_osszes": 2970,
-      "flotta_pct": 11.8,
+      "flotta_db": 353,
+      "flotta_osszes": 2966,
+      "flotta_pct": 11.9,
       "rollout": {
-        "teljes": 17,
+        "teljes": 16,
         "elérhető": 1,
         "letöltés": 1,
         "telepítés": 0
@@ -411,8 +432,8 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 654,
-      "flotta_osszes": 2970,
+      "flotta_db": 653,
+      "flotta_osszes": 2966,
       "flotta_pct": 22.0,
       "rollout": {
         "teljes": 21,
@@ -469,8 +490,8 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 607,
-      "flotta_osszes": 2970,
+      "flotta_db": 606,
+      "flotta_osszes": 2966,
       "flotta_pct": 20.4,
       "rollout": {
         "teljes": 1,
@@ -527,8 +548,8 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 1031,
-      "flotta_osszes": 2970,
+      "flotta_db": 1028,
+      "flotta_osszes": 2966,
       "flotta_pct": 34.7,
       "rollout": {
         "teljes": 6,
@@ -627,8 +648,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 93,
-      "flotta_osszes": 3335,
-      "flotta_pct": 2.8,
+      "flotta_osszes": 2960,
+      "flotta_pct": 3.1,
       "rollout": {
         "teljes": 0,
         "elérhető": 0,
@@ -716,7 +737,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 152,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 5.1,
       "rollout": {
         "teljes": 2,
@@ -788,8 +809,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 136,
-      "flotta_osszes": 3335,
-      "flotta_pct": 4.1,
+      "flotta_osszes": 2960,
+      "flotta_pct": 4.6,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
@@ -851,8 +872,8 @@
       "fsd": "HW4 14.3.12 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.12",
-      "flotta_db": 1029,
-      "flotta_osszes": 2970,
+      "flotta_db": 1026,
+      "flotta_osszes": 2966,
       "flotta_pct": 34.6,
       "rollout": {
         "teljes": 6,
@@ -943,8 +964,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.12",
       "flotta_db": 135,
-      "flotta_osszes": 3335,
-      "flotta_pct": 4.0,
+      "flotta_osszes": 2960,
+      "flotta_pct": 4.6,
       "rollout": {
         "teljes": 0,
         "elérhető": 0,
@@ -1033,7 +1054,7 @@
       "fsd_hw3": "14.2 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 8,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 0.3,
       "rollout": {
         "teljes": 0,
@@ -1088,7 +1109,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 359,
-      "flotta_osszes": 2970,
+      "flotta_osszes": 2966,
       "flotta_pct": 12.1,
       "rollout": {
         "teljes": 3,
@@ -1162,8 +1183,8 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 326,
-      "flotta_osszes": 3335,
-      "flotta_pct": 9.8,
+      "flotta_osszes": 2960,
+      "flotta_pct": 11.0,
       "rollout": {
         "teljes": 2,
         "elérhető": 0,
@@ -1256,7 +1277,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 7,
-      "flotta_osszes": 3335,
+      "flotta_osszes": 2960,
       "flotta_pct": 0.2,
       "rollout": {
         "teljes": 1,
@@ -1299,80 +1320,6 @@
         "Vészhelyzeti elhajtás",
         "Halloween mód",
         "Biztonsági fejlesztések"
-      ]
-    },
-    {
-      "version": "2026.38",
-      "datum": "2026-09-30",
-      "fsd": null,
-      "fsd_hw3": null,
-      "fsd_hw4": null,
-      "flotta_db": 68,
-      "flotta_osszes": 3335,
-      "flotta_pct": 2.0,
-      "rollout": {
-        "teljes": 0,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "USA",
-        "Egyesült Királyság",
-        "Németország",
-        "Svájc",
-        "Hollandia",
-        "Olaszország",
-        "Csehország",
-        "Ausztria",
-        "Tajvan",
-        "Franciaország",
-        "Lengyelország",
-        "Belgium",
-        "Spanyolország",
-        "Izrael",
-        "Ukrajna",
-        "Dánia",
-        "Morocco",
-        "Kanada",
-        "Norvégia",
-        "Törökország"
-      ],
-      "features": [
-        {
-          "cim": "Dynamic Headlight Leveling",
-          "leiras": "Low beams will automatically adjust their aim based on driving conditions and nearby traffic to maximize your visibility while reducing glare for other road users.",
-          "cim_hu": "Dinamikus fényszóró-szintezés",
-          "leiras_hu": "A tompított fényszórók mostantól automatikusan igazítják a fényirányt a vezetési körülmények és a környező forgalom alapján, hogy maximalizálják a látásodat, miközben csökkentik a többi közlekedő vakítását.",
-          "customer_version": "2026.38"
-        },
-        {
-          "cim": "Security Improvements",
-          "leiras": "This update includes important security fixes and improvements.",
-          "cim_hu": "Biztonsági fejlesztések",
-          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
-          "customer_version": "2026.38"
-        },
-        {
-          "cim": "Supercharger Site Maps",
-          "leiras": "You can now see a detailed view of select Tesla Superchargers by tapping \"View Site Map.\" When navigating to a pilot location, the site layout and live occupancy (Available / Occupied / Down) will be displayed upon arrival.",
-          "cim_hu": "Supercharger helyszín-térképek",
-          "leiras_hu": "Mostantól részletes nézetet láthatsz egyes Tesla Superchargerekről a „Helyszín-térkép megtekintése” megérintésével. Amikor egy kísérleti helyszínre navigálsz, megérkezéskor megjelenik a helyszín elrendezése és az élő foglaltság (Szabad / Foglalt / Üzemen kívül).",
-          "customer_version": "2026.38"
-        },
-        {
-          "cim": "Visual Updates",
-          "leiras": "The center display now features higher quality images of your Tesla, and an enhanced park scene environment.",
-          "cim_hu": "Vizuális frissítések",
-          "leiras_hu": "A központi kijelző mostantól jobb minőségű képeket mutat a Tesládról, és továbbfejlesztett parkolási környezet jelenik meg.",
-          "customer_version": "2026.38"
-        }
-      ],
-      "feature_cimek": [
-        "Dinamikus fényszóró-szintezés",
-        "Biztonsági fejlesztések",
-        "Supercharger helyszín-térképek",
-        "Vizuális frissítések"
       ]
     }
   ]
