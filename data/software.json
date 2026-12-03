@@ -1,45 +1,34 @@
 {
   "meta": {
-    "updated": "2026-12-02T01:35:33.000000Z",
+    "updated": "2026-12-03T06:13:37.000000Z",
     "forras": "Teslascope publikus API (teslascope.com/api/software)",
     "megjegyzes": "Automatikusan frissül GitHub Actions cron-nal (naponta). A flotta-adatok (darab, %) a Teslascope közösségi flottájából származnak; az európai/magyar rollout ettől eltérhet."
   },
   "latest": {
-    "version": "2026.44.3.1",
-    "datum": "2026-11-27",
+    "version": "2026.44.3.2",
+    "datum": "2026-12-02",
     "fsd": null,
     "fsd_hw3": null,
     "fsd_hw4": null,
-    "flotta_db": 63,
-    "flotta_osszes": 2966,
-    "flotta_pct": 2.1,
+    "flotta_db": 13,
+    "flotta_osszes": 2970,
+    "flotta_pct": 0.4,
     "rollout": {
-      "teljes": 64,
-      "elérhető": 3,
-      "letöltés": 2,
+      "teljes": 12,
+      "elérhető": 0,
+      "letöltés": 0,
       "telepítés": 0
     },
     "orszagok": [
-      "USA",
-      "Egyesült Királyság",
-      "Németország",
-      "Franciaország",
       "Svájc",
-      "Spanyolország",
+      "Németország",
+      "Egyesült Királyság",
       "Tajvan",
-      "Thaiföld",
-      "Szlovákia",
-      "Kanada",
-      "Norvégia",
-      "Ausztria",
-      "Svédország",
-      "Olaszország",
-      "Lengyelország",
+      "Spanyolország",
       "Hollandia",
-      "Dánia",
-      "Írország",
-      "Ukrajna",
-      "Portugal"
+      "Franciaország",
+      "Ausztria",
+      "Szlovákia"
     ],
     "features": [
       {
@@ -47,7 +36,7 @@
         "leiras": "This release contains minor fixes and improvements",
         "cim_hu": "Kisebb javítások",
         "leiras_hu": "Ez a kiadás kisebb javításokat és fejlesztéseket tartalmaz.",
-        "customer_version": "2026.44.3.1"
+        "customer_version": "2026.44.3.2"
       }
     ],
     "feature_cimek": [
@@ -56,16 +45,69 @@
   },
   "verziok": [
     {
+      "version": "2026.44.3.1",
+      "datum": "2026-11-27",
+      "fsd": null,
+      "fsd_hw3": null,
+      "fsd_hw4": null,
+      "flotta_db": 108,
+      "flotta_osszes": 2970,
+      "flotta_pct": 3.6,
+      "rollout": {
+        "teljes": 24,
+        "elérhető": 2,
+        "letöltés": 0,
+        "telepítés": 0
+      },
+      "orszagok": [
+        "USA",
+        "Egyesült Királyság",
+        "Németország",
+        "Svájc",
+        "Franciaország",
+        "Spanyolország",
+        "Tajvan",
+        "Ausztria",
+        "Hollandia",
+        "Dánia",
+        "Kanada",
+        "Magyarország",
+        "Írország",
+        "Ukrajna",
+        "Lengyelország",
+        "Olaszország",
+        "Svédország",
+        "Portugal",
+        "Norvégia",
+        "Szlovákia",
+        "Thaiföld",
+        "Bulgaria",
+        "Belgium"
+      ],
+      "features": [
+        {
+          "cim": "Minor Fixes",
+          "leiras": "This release contains minor fixes and improvements",
+          "cim_hu": "Kisebb javítások",
+          "leiras_hu": "Ez a kiadás kisebb javításokat és fejlesztéseket tartalmaz.",
+          "customer_version": "2026.44.3.1"
+        }
+      ],
+      "feature_cimek": [
+        "Kisebb javítások"
+      ]
+    },
+    {
       "version": "2026.44.1",
       "datum": "2026-11-17",
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 531,
-      "flotta_osszes": 2966,
+      "flotta_db": 532,
+      "flotta_osszes": 2970,
       "flotta_pct": 17.9,
       "rollout": {
-        "teljes": 26,
+        "teljes": 24,
         "elérhető": 1,
         "letöltés": 2,
         "telepítés": 0
@@ -178,7 +220,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 47,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 1.6,
       "rollout": {
         "teljes": 6,
@@ -234,7 +276,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 1.4,
       "rollout": {
         "teljes": 1,
@@ -272,7 +314,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -285,13 +327,34 @@
       "feature_cimek": []
     },
     {
+      "version": "2026.38.6.12",
+      "datum": "2026-12-03",
+      "fsd": "HW4 15.0.2",
+      "fsd_hw3": null,
+      "fsd_hw4": "15.0.2",
+      "flotta_db": 2,
+      "flotta_osszes": 2970,
+      "flotta_pct": 0.1,
+      "rollout": {
+        "teljes": 1,
+        "elérhető": 0,
+        "letöltés": 0,
+        "telepítés": 0
+      },
+      "orszagok": [
+        "USA"
+      ],
+      "features": [],
+      "feature_cimek": []
+    },
+    {
       "version": "2026.38.6.11",
       "datum": "2026-11-21",
       "fsd": "HW4 15.0.1",
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 1.0,
       "rollout": {
         "teljes": 0,
@@ -312,7 +375,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -331,7 +394,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 137,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 4.6,
       "rollout": {
         "teljes": 8,
@@ -362,11 +425,11 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 353,
-      "flotta_osszes": 2966,
+      "flotta_db": 354,
+      "flotta_osszes": 2970,
       "flotta_pct": 11.9,
       "rollout": {
-        "teljes": 16,
+        "teljes": 15,
         "elérhető": 1,
         "letöltés": 1,
         "telepítés": 0
@@ -391,8 +454,8 @@
         "Svédország",
         "Magyarország",
         "Tajvan",
-        "Ukrajna",
         "Izrael",
+        "Ukrajna",
         "Greece",
         "Iceland",
         "Szlovákia",
@@ -432,11 +495,11 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 653,
-      "flotta_osszes": 2966,
+      "flotta_db": 654,
+      "flotta_osszes": 2970,
       "flotta_pct": 22.0,
       "rollout": {
-        "teljes": 21,
+        "teljes": 20,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 0
@@ -491,7 +554,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 606,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 20.4,
       "rollout": {
         "teljes": 1,
@@ -549,8 +612,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 1028,
-      "flotta_osszes": 2966,
-      "flotta_pct": 34.7,
+      "flotta_osszes": 2970,
+      "flotta_pct": 34.6,
       "rollout": {
         "teljes": 6,
         "elérhető": 0,
@@ -648,7 +711,7 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 93,
-      "flotta_osszes": 2960,
+      "flotta_osszes": 2958,
       "flotta_pct": 3.1,
       "rollout": {
         "teljes": 0,
@@ -737,7 +800,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 152,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 5.1,
       "rollout": {
         "teljes": 2,
@@ -809,7 +872,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 136,
-      "flotta_osszes": 2960,
+      "flotta_osszes": 2958,
       "flotta_pct": 4.6,
       "rollout": {
         "teljes": 1,
@@ -873,8 +936,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.12",
       "flotta_db": 1026,
-      "flotta_osszes": 2966,
-      "flotta_pct": 34.6,
+      "flotta_osszes": 2970,
+      "flotta_pct": 34.5,
       "rollout": {
         "teljes": 6,
         "elérhető": 1,
@@ -964,7 +1027,7 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.12",
       "flotta_db": 135,
-      "flotta_osszes": 2960,
+      "flotta_osszes": 2958,
       "flotta_pct": 4.6,
       "rollout": {
         "teljes": 0,
@@ -1054,7 +1117,7 @@
       "fsd_hw3": "14.2 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 8,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 0.3,
       "rollout": {
         "teljes": 0,
@@ -1109,7 +1172,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 359,
-      "flotta_osszes": 2966,
+      "flotta_osszes": 2970,
       "flotta_pct": 12.1,
       "rollout": {
         "teljes": 3,
@@ -1173,152 +1236,6 @@
         }
       ],
       "feature_cimek": [
-        "Biztonsági fejlesztések"
-      ]
-    },
-    {
-      "version": "2026.38.3.1",
-      "datum": "2026-10-08",
-      "fsd": null,
-      "fsd_hw3": null,
-      "fsd_hw4": null,
-      "flotta_db": 326,
-      "flotta_osszes": 2960,
-      "flotta_pct": 11.0,
-      "rollout": {
-        "teljes": 2,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "USA",
-        "Egyesült Királyság",
-        "Németország",
-        "Franciaország",
-        "Svájc",
-        "Dánia",
-        "Olaszország",
-        "Kanada",
-        "Ausztria",
-        "Hollandia",
-        "Lengyelország",
-        "Spanyolország",
-        "Norvégia",
-        "Tajvan",
-        "Csehország",
-        "Belgium",
-        "Ukrajna",
-        "Magyarország",
-        "Lithuania",
-        "Japán",
-        "Iceland",
-        "Portugal",
-        "Egyesült Arab Emírségek",
-        "Új-Zéland",
-        "Bulgaria",
-        "Izrael",
-        "Svédország",
-        "Törökország",
-        "Hongkong",
-        "Thaiföld",
-        "Fülöp-szigetek",
-        "Szingapúr",
-        "Katar",
-        "Szlovákia",
-        "Malajzia",
-        "Slovenia",
-        "Morocco",
-        "Romania",
-        "Kolumbia",
-        "Írország"
-      ],
-      "features": [
-        {
-          "cim": "Emergency Drive Away",
-          "leiras": "Emergency Drive Away lets you shift into Drive while a Supercharger cable is still connected. Use it only in an emergency: driving away with the cable attached will damage your vehicle and the Supercharger, and you may be responsible for repair costs. When you activate this feature, short recordings from your vehicle's cameras are shared with Tesla.",
-          "cim_hu": "Vészhelyzeti elhajtás",
-          "leiras_hu": "A Vészhelyzeti elhajtás lehetővé teszi, hogy D (hajtás) fokozatba válts, miközben a Supercharger kábel még csatlakoztatva van. Csak vészhelyzetben használd: a csatlakoztatott kábellel való elhajtás károsítja az autót és a Superchargert, és a javítási költségek téged terhelhetnek. A funkció aktiválásakor az autó kameráinak rövid felvételeit megosztjuk a Teslával.",
-          "customer_version": "2026.38.3.1"
-        },
-        {
-          "cim": "Halloween Mode",
-          "leiras": "Spread holiday fear year round with Halloween Mode. Put a Ghost Costume on your car visualization. Turn on Trick or Treat Mode to play spooky sounds and flicker the lights when visitors approach. Schedule a haunting light show, and turn your car into a chilling Photobooth!",
-          "cim_hu": "Halloween mód",
-          "leiras_hu": "A Halloween mód egész évben hozza az ünnepi borzongást. Tegyél szellemjelmezt az autó megjelenítésére. Kapcsold be a Trick or Treat módot, hogy ijesztő hangok szólaljanak meg és villogjanak a fények, amikor látogatók közelednek. Ütemezz kísérteties fényshow-t, és alakítsd az autódat hátborzongató fotófülkévé!",
-          "customer_version": "2026.38.3.1"
-        },
-        {
-          "cim": "Security Improvements",
-          "leiras": "This update includes important security fixes and improvements.",
-          "cim_hu": "Biztonsági fejlesztések",
-          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
-          "customer_version": "2026.38.3.1"
-        },
-        {
-          "cim": "Set Arrival Energy",
-          "leiras": "Set your desired Arrival Energy for any trip from your phone. Open the location tab in the Tesla Mobile App, enter your destination, and tap Set Arrival Energy. Requires Mobile App v4.58.0 or later.",
-          "cim_hu": "Érkezési energia beállítása",
-          "leiras_hu": "Állítsd be a kívánt érkezési energiát bármely úthoz a telefonodról. Nyisd meg a Hely fület a Tesla mobilalkalmazásban, add meg a célállomást, és koppints az Érkezési energia beállítása gombra. A mobilalkalmazás 4.58.0-s vagy újabb verziója szükséges.",
-          "customer_version": "2026.38.3.1"
-        }
-      ],
-      "feature_cimek": [
-        "Vészhelyzeti elhajtás",
-        "Halloween mód",
-        "Biztonsági fejlesztések",
-        "Érkezési energia beállítása"
-      ]
-    },
-    {
-      "version": "2026.38.3",
-      "datum": "2026-10-06",
-      "fsd": null,
-      "fsd_hw3": null,
-      "fsd_hw4": null,
-      "flotta_db": 7,
-      "flotta_osszes": 2960,
-      "flotta_pct": 0.2,
-      "rollout": {
-        "teljes": 1,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "Egyesült Királyság",
-        "Spanyolország",
-        "Németország",
-        "Tajvan",
-        "Norvégia",
-        "USA"
-      ],
-      "features": [
-        {
-          "cim": "Emergency Drive Away",
-          "leiras": "Emergency Drive Away lets you shift into Drive while a Supercharger cable is still connected. Use it only in an emergency: driving away with the cable attached will damage your vehicle and the Supercharger, and you may be responsible for repair costs. When you activate this feature, short recordings from your vehicle's cameras are shared with Tesla.",
-          "cim_hu": "Vészhelyzeti elhajtás",
-          "leiras_hu": "A Vészhelyzeti elhajtás lehetővé teszi, hogy D (hajtás) fokozatba válts, miközben a Supercharger kábel még csatlakoztatva van. Csak vészhelyzetben használd: a csatlakoztatott kábellel való elhajtás károsítja az autót és a Superchargert, és a javítási költségek téged terhelhetnek. A funkció aktiválásakor az autó kameráinak rövid felvételeit megosztjuk a Teslával.",
-          "customer_version": "2026.38.3"
-        },
-        {
-          "cim": "Halloween Mode",
-          "leiras": "Spread holiday fear year round with Halloween Mode. Put a Ghost Costume on your car visualization. Turn on Trick or Treat Mode to play spooky sounds and flicker the lights when visitors approach. Schedule a haunting light show, and turn your car into a chilling Photobooth!",
-          "cim_hu": "Halloween mód",
-          "leiras_hu": "A Halloween mód egész évben hozza az ünnepi borzongást. Tegyél szellemjelmezt az autó megjelenítésére. Kapcsold be a Trick or Treat módot, hogy ijesztő hangok szólaljanak meg és villogjanak a fények, amikor látogatók közelednek. Ütemezz kísérteties fényshow-t, és alakítsd az autódat hátborzongató fotófülkévé!",
-          "customer_version": "2026.38.3"
-        },
-        {
-          "cim": "Security Improvements",
-          "leiras": "This update includes important security fixes and improvements.",
-          "cim_hu": "Biztonsági fejlesztések",
-          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
-          "customer_version": "2026.38.3"
-        }
-      ],
-      "feature_cimek": [
-        "Vészhelyzeti elhajtás",
-        "Halloween mód",
         "Biztonsági fejlesztések"
       ]
     }
