@@ -1,72 +1,115 @@
 {
   "meta": {
-    "updated": "2026-12-06T13:36:18.000000Z",
+    "updated": "2026-12-07T16:01:58.000000Z",
     "forras": "Teslascope publikus API (teslascope.com/api/software)",
     "megjegyzes": "Automatikusan frissül GitHub Actions cron-nal (naponta). A flotta-adatok (darab, %) a Teslascope közösségi flottájából származnak; az európai/magyar rollout ettől eltérhet."
   },
   "latest": {
-    "version": "2026.44.3.2",
-    "datum": "2026-12-02",
-    "fsd": "HW4 14.3.13",
+    "version": "2026.45.3.1",
+    "datum": "2026-12-06",
+    "fsd": null,
     "fsd_hw3": null,
-    "fsd_hw4": "14.3.13",
-    "flotta_db": 82,
-    "flotta_osszes": 3005,
-    "flotta_pct": 2.7,
+    "fsd_hw4": null,
+    "flotta_db": 3,
+    "flotta_osszes": 3030,
+    "flotta_pct": 0.1,
     "rollout": {
-      "teljes": 18,
+      "teljes": 0,
       "elérhető": 0,
       "letöltés": 0,
       "telepítés": 0
     },
     "orszagok": [
-      "USA",
-      "Egyesült Királyság",
-      "Svájc",
-      "Németország",
-      "Franciaország",
-      "Spanyolország",
-      "Tajvan",
       "Hollandia",
-      "Ausztria",
-      "Norvégia",
-      "Unknown",
-      "Magyarország",
-      "Írország",
-      "Olaszország",
-      "Lengyelország",
-      "Kanada",
-      "Svédország",
-      "Bulgaria",
-      "Ukrajna",
-      "Szlovákia"
+      "Olaszország"
     ],
     "features": [
       {
-        "cim": "Minor Fixes",
-        "leiras": "This release contains minor fixes and improvements",
-        "cim_hu": "Kisebb javítások",
-        "leiras_hu": "Ez a kiadás kisebb javításokat és fejlesztéseket tartalmaz.",
-        "customer_version": "2026.44.3.2"
+        "cim": "Tesla Assisted Driving",
+        "leiras": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and objects, make left and right turns and stop at your destination. You and anyone you authorize must use additional caution and remain attentive. It does not make your vehicle autonomous. Do not become complacent.  \n\nTesla Assisted Driving is enabled on your vehicle. To use the feature, first watch the tutorial and take the quiz, available in the Assisted Driving App or in Control > Assisted Driving. Then press the Start Assisted Driving button on the UI, or press the right scroll wheel button once. You can disable Tesla Assisted Driving in Assisted Driving Settings.",
+        "cim_hu": "Tesla Asszisztált Vezetés",
+        "leiras_hu": "A Tesla Asszisztált Vezetés a felügyeleted mellett szinte bárhová elvezeti a Tesládat. Parkoló állapotból indul, sávot vált, kiválasztja az elágazásokat a navigációs útvonalat követve, kikerüli a többi járművet és akadályt, balra-jobbra kanyarodik, és megáll a célállomásnál. Neked és mindenkinek, akit felhatalmazol, fokozott óvatossággal és figyelemmel kell lenned. Ez nem teszi önvezetővé az autót. Ne légy elbizakodott. A Tesla Asszisztált Vezetés engedélyezve van a járműveden. A használathoz először nézd meg az oktatóanyagot és töltsd ki a kvízt (az Asszisztált Vezetés alkalmazásban vagy a Vezérlés > Asszisztált Vezetés menüben). Ezután nyomd meg az Asszisztált Vezetés indítása gombot a kijelzőn, vagy egyszer a jobb oldali görgőt. A Tesla Asszisztált Vezetést az Asszisztált Vezetés beállításaiban kapcsolhatod ki.",
+        "customer_version": "2026.45.3.1"
+      },
+      {
+        "cim": "Tesla Assisted Driving v14.3.13",
+        "leiras": "Tesla Assisted Driving v14.3.13 includes:\n- Upgraded the Reinforcement Learning (RL) stage of training the TAD neural network, resulting in improvements in a wide variety of driving scenarios.\n- Upgraded the neural network vision encoder, improving understanding in rare and low-visibility scenarios, strengthening 3D geometry understanding, and expanding traffic sign understanding.\n- Rewrote the AI compiler and runtime from the ground up with MLIR, resulting in 20% faster reaction time and improving model iteration speed.\n- Enhanced response to emergency vehicles, school buses, right-of-way violators, and other rare vehicles. \n- Improved handling of small animals by focusing RL training on harder examples and adding rewards for better proactive safety.\n- Improved traffic light handling at complex intersections with compound lights, curved roads, and yellow light stopping — driven by training on hard RL examples sourced from the Tesla fleet.\n- Improved handling for rare and unusual objects extending, hanging, or leaning into the vehicle path by sourcing infrequent events from the fleet.\n- Help Tesla improve Assisted Driving by selecting an intervention reason on the main screen after taking over.\n- You can now see distance traveled in Tesla Assisted Driving without an intervention. The Assisted Driving App will also show your longest intervention-free streak.",
+        "cim_hu": null,
+        "leiras_hu": null,
+        "customer_version": "2026.45.3.1"
       }
     ],
     "feature_cimek": [
-      "Kisebb javítások"
+      "Tesla Asszisztált Vezetés",
+      "Tesla Assisted Driving v14.3.13"
     ]
   },
   "verziok": [
+    {
+      "version": "2026.44.3.2",
+      "datum": "2026-12-02",
+      "fsd": "HW4 14.3.13",
+      "fsd_hw3": null,
+      "fsd_hw4": "14.3.13",
+      "flotta_db": 134,
+      "flotta_osszes": 3030,
+      "flotta_pct": 4.4,
+      "rollout": {
+        "teljes": 32,
+        "elérhető": 1,
+        "letöltés": 0,
+        "telepítés": 0
+      },
+      "orszagok": [
+        "USA",
+        "Egyesült Királyság",
+        "Németország",
+        "Svájc",
+        "Franciaország",
+        "Tajvan",
+        "Hollandia",
+        "Spanyolország",
+        "Ausztria",
+        "Ukrajna",
+        "Iceland",
+        "Dánia",
+        "Malajzia",
+        "Norvégia",
+        "Unknown",
+        "Magyarország",
+        "Írország",
+        "Olaszország",
+        "Lengyelország",
+        "Kanada",
+        "Svédország",
+        "Bulgaria",
+        "Szlovákia"
+      ],
+      "features": [
+        {
+          "cim": "Minor Fixes",
+          "leiras": "This release contains minor fixes and improvements",
+          "cim_hu": "Kisebb javítások",
+          "leiras_hu": "Ez a kiadás kisebb javításokat és fejlesztéseket tartalmaz.",
+          "customer_version": "2026.44.3.2"
+        }
+      ],
+      "feature_cimek": [
+        "Kisebb javítások"
+      ]
+    },
     {
       "version": "2026.44.3.1",
       "datum": "2026-11-27",
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 130,
-      "flotta_osszes": 3005,
+      "flotta_db": 131,
+      "flotta_osszes": 3030,
       "flotta_pct": 4.3,
       "rollout": {
-        "teljes": 11,
-        "elérhető": 1,
+        "teljes": 8,
+        "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
       },
@@ -115,8 +158,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 534,
-      "flotta_osszes": 3005,
-      "flotta_pct": 17.8,
+      "flotta_osszes": 3030,
+      "flotta_pct": 17.6,
       "rollout": {
         "teljes": 21,
         "elérhető": 1,
@@ -231,7 +274,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 47,
-      "flotta_osszes": 3005,
+      "flotta_osszes": 3030,
       "flotta_pct": 1.6,
       "rollout": {
         "teljes": 6,
@@ -287,7 +330,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 3005,
+      "flotta_osszes": 3030,
       "flotta_pct": 1.4,
       "rollout": {
         "teljes": 1,
@@ -325,7 +368,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3005,
+      "flotta_osszes": 3030,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -338,16 +381,37 @@
       "feature_cimek": []
     },
     {
+      "version": "2026.38.6.13",
+      "datum": "2026-12-07",
+      "fsd": "HW4 15.0.3",
+      "fsd_hw3": null,
+      "fsd_hw4": "15.0.3",
+      "flotta_db": 3,
+      "flotta_osszes": 3030,
+      "flotta_pct": 0.1,
+      "rollout": {
+        "teljes": 2,
+        "elérhető": 0,
+        "letöltés": 0,
+        "telepítés": 0
+      },
+      "orszagok": [
+        "USA"
+      ],
+      "features": [],
+      "feature_cimek": []
+    },
+    {
       "version": "2026.38.6.12",
       "datum": "2026-12-03",
       "fsd": "HW4 15.0.2",
       "fsd_hw3": null,
       "fsd_hw4": "15.0.2",
-      "flotta_db": 30,
-      "flotta_osszes": 3005,
+      "flotta_db": 31,
+      "flotta_osszes": 3030,
       "flotta_pct": 1.0,
       "rollout": {
-        "teljes": 1,
+        "teljes": 0,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -365,7 +429,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 3005,
+      "flotta_osszes": 3030,
       "flotta_pct": 1.0,
       "rollout": {
         "teljes": 0,
@@ -386,7 +450,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3005,
+      "flotta_osszes": 3030,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -405,8 +469,8 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 137,
-      "flotta_osszes": 3005,
-      "flotta_pct": 4.6,
+      "flotta_osszes": 3030,
+      "flotta_pct": 4.5,
       "rollout": {
         "teljes": 8,
         "elérhető": 0,
@@ -437,8 +501,8 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 354,
-      "flotta_osszes": 3005,
-      "flotta_pct": 11.8,
+      "flotta_osszes": 3030,
+      "flotta_pct": 11.7,
       "rollout": {
         "teljes": 15,
         "elérhető": 1,
@@ -506,11 +570,11 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 662,
-      "flotta_osszes": 3005,
-      "flotta_pct": 22.0,
+      "flotta_db": 664,
+      "flotta_osszes": 3030,
+      "flotta_pct": 21.9,
       "rollout": {
-        "teljes": 15,
+        "teljes": 13,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 0
@@ -565,8 +629,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 606,
-      "flotta_osszes": 3005,
-      "flotta_pct": 20.2,
+      "flotta_osszes": 3030,
+      "flotta_pct": 20.0,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
@@ -623,8 +687,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 1028,
-      "flotta_osszes": 3005,
-      "flotta_pct": 34.2,
+      "flotta_osszes": 3030,
+      "flotta_pct": 33.9,
       "rollout": {
         "teljes": 7,
         "elérhető": 0,
@@ -722,7 +786,7 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 93,
-      "flotta_osszes": 3001,
+      "flotta_osszes": 3016,
       "flotta_pct": 3.1,
       "rollout": {
         "teljes": 0,
@@ -811,8 +875,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 152,
-      "flotta_osszes": 3005,
-      "flotta_pct": 5.1,
+      "flotta_osszes": 3030,
+      "flotta_pct": 5.0,
       "rollout": {
         "teljes": 2,
         "elérhető": 1,
@@ -883,7 +947,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 136,
-      "flotta_osszes": 3001,
+      "flotta_osszes": 3016,
       "flotta_pct": 4.5,
       "rollout": {
         "teljes": 1,
@@ -947,10 +1011,10 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.12",
       "flotta_db": 1026,
-      "flotta_osszes": 3005,
-      "flotta_pct": 34.1,
+      "flotta_osszes": 3030,
+      "flotta_pct": 33.9,
       "rollout": {
-        "teljes": 6,
+        "teljes": 5,
         "elérhető": 1,
         "letöltés": 0,
         "telepítés": 0
@@ -1038,7 +1102,7 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.12",
       "flotta_db": 135,
-      "flotta_osszes": 3001,
+      "flotta_osszes": 3016,
       "flotta_pct": 4.5,
       "rollout": {
         "teljes": 0,
@@ -1119,135 +1183,6 @@
         "Sebességprofilok",
         "Önvezetés indítása parkoló állapotból",
         "Kezelőfelület-fejlesztések"
-      ]
-    },
-    {
-      "version": "2026.38.4.5",
-      "datum": "2026-11-10",
-      "fsd": "HW4 14.3.13 · HW3 14.2 Lite",
-      "fsd_hw3": "14.2 Lite",
-      "fsd_hw4": "14.3.13",
-      "flotta_db": 8,
-      "flotta_osszes": 3005,
-      "flotta_pct": 0.3,
-      "rollout": {
-        "teljes": 0,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "Dél-Korea"
-      ],
-      "features": [
-        {
-          "cim": "FSD (Supervised) v14.2 Lite",
-          "leiras": "FSD (Supervised) v14.2 Lite includes:\n\n- Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that have been made to HW4 including Reinforcement Learning (RL) and offline models for HW3.\n- Improved both proactive and reactive responsiveness across a wide variety of categories including navigation handling, merges and forks, pedestrian interactions, traffic lights, and vehicle cut-in scenarios.\n- Improved general comfort in nominal scenarios through fewer false slowdowns, smoother steering and more consistent lane centering.\n- Introduced unparking and reversing capabilities.\n- Introduced Speed Profiles to further customize driving style preference.",
-          "cim_hu": "FSD (Felügyelt) v14.2 Lite",
-          "leiras_hu": "Az FSD (Felügyelt) v14.2 Lite újdonságai:\n- A HW4 V14 intelligenciáját átültettük a HW3-ba. Így a HW3 közvetlenül, a HW4 V14-et útmutatóként használva tanulja meg a helyzetek kezelését. Ez a folyamat felszabadítja a HW4-hez készült fejlesztéseket — köztük a megerősítéses tanulást (RL) és az offline modelleket — a HW3 számára.\n- Javult a proaktív és reaktív reagálókészség a helyzetek széles körében: navigációkezelés, sávváltás és elágazások, gyalogos-interakciók, jelzőlámpák és sávba beváltó (cut-in) helyzetek.\n- Javult az általános komfort a megszokott helyzetekben: kevesebb téves lassítás, simább kormányzás és egyenletesebb sávközépen tartás.\n- Új kiparkolási és tolatási képességek.\n- Új sebességprofilok a vezetési stílus további finomításához.",
-          "customer_version": "2026.38.4.5"
-        },
-        {
-          "cim": "Speed Profiles",
-          "leiras": "FSD (Supervised) will determine the appropriate speed based on a mix of driver profile, speed limit, and surrounding traffic. \n- Driver profile has a strong impact on behavior. The more assertive the profile, the higher the max speed.\n- Right scroll-wheel up/down will adjust the Speed Profile from SLOTH, CHILL, STANDARD, or HURRY.",
-          "cim_hu": "Sebességprofilok",
-          "leiras_hu": "Az FSD (Felügyelt) a vezetői profil, a sebességkorlát és a környező forgalom alapján határozza meg a megfelelő sebességet.\n- A vezetői profil erősen befolyásolja a viselkedést: minél magabiztosabb a profil, annál nagyobb a maximális sebesség.\n- A jobb oldali görgő fel/le a sebességprofilt állítja: SLOTH, CHILL, STANDARD vagy HURRY.",
-          "customer_version": "2026.38.4.5"
-        },
-        {
-          "cim": "Start Self-Driving from Park",
-          "leiras": "A button will appear on the screen when driver requirements are met. Driver requirements include (but are not limited to):\n- Driver is seated in driver's seat\n- Driver is buckled\n- Cabin Camera is unobstructed\n\nBrake Confirm requires the driver to press and release the brake pedal before FSD (Supervised) can be activated. When Brake Confirm is disabled, pressing the button will allow Self-Driving to apply the brakes and engage FSD (Supervised). If driver detection requirements are not met or if FSD (Supervised) does not detect a driver, you will be required to press and release the brake pedal to confirm. You can enable Brake Confirm in Self-Driving > Brake Confirm. \n\nThis feature does not make your vehicle autonomous and you must remain attentive and be ready to take over at any time. Only a licensed driver authorized to operate the vehicle should be allowed access to the driver's seat position any time the vehicle is not in Theater or Arcade modes.",
-          "cim_hu": "Önvezetés indítása parkoló állapotból",
-          "leiras_hu": "A gomb akkor jelenik meg a képernyőn, ha a vezetőre vonatkozó feltételek teljesülnek. A feltételek (többek között):\n- A vezető a vezetőülésben ül\n- A vezető be van kötve\n- Az utastéri kamera látóterét semmi nem takarja\n\nA Fék-visszaigazolás megköveteli, hogy a vezető megnyomja és elengedje a fékpedált, mielőtt az FSD (Felügyelt) aktiválható. Ha a Fék-visszaigazolás ki van kapcsolva, a gomb megnyomásával az önvezetés fékezhet és aktiválhatja az FSD-t (Felügyelt). Ha a vezetőfelismerés feltételei nem teljesülnek, vagy az FSD (Felügyelt) nem érzékeli a vezetőt, meg kell nyomnod és el kell engedned a fékpedált a megerősítéshez. A Fék-visszaigazolást az Önvezetés > Fék-visszaigazolás menüben kapcsolhatod be.\n\nEz a funkció nem teszi önvezetővé az autót, és folyamatosan figyelned kell, készen arra, hogy bármikor átvedd az irányítást. Csak a jármű vezetésére jogosult, érvényes jogosítvánnyal rendelkező személy foglalhatja el a vezetőülést, amíg a jármű nincs Színház vagy Játéktermi módban.",
-          "customer_version": "2026.38.4.5"
-        },
-        {
-          "cim": "UI Improvements",
-          "leiras": "Adjust settings like the Speed Profile directly from the Self-Driving visualization on the center display.",
-          "cim_hu": "Kezelőfelület-fejlesztések",
-          "leiras_hu": "Állítsd be a sebességprofilt közvetlenül a központi kijelző önvezetés-vizualizációjából.",
-          "customer_version": "2026.38.4.5"
-        }
-      ],
-      "feature_cimek": [
-        "FSD (Felügyelt) v14.2 Lite",
-        "Sebességprofilok",
-        "Önvezetés indítása parkoló állapotból",
-        "Kezelőfelület-fejlesztések"
-      ]
-    },
-    {
-      "version": "2026.38.3.2",
-      "datum": "2026-10-22",
-      "fsd": null,
-      "fsd_hw3": null,
-      "fsd_hw4": null,
-      "flotta_db": 359,
-      "flotta_osszes": 3001,
-      "flotta_pct": 12.0,
-      "rollout": {
-        "teljes": 3,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "USA",
-        "Egyesült Királyság",
-        "Németország",
-        "Franciaország",
-        "Dánia",
-        "Svájc",
-        "Olaszország",
-        "Kanada",
-        "Hollandia",
-        "Ausztria",
-        "Lengyelország",
-        "Spanyolország",
-        "Norvégia",
-        "Belgium",
-        "Csehország",
-        "Portugal",
-        "Magyarország",
-        "Japán",
-        "Tajvan",
-        "Svédország",
-        "Dél-Korea",
-        "Greece",
-        "Új-Zéland",
-        "Izrael",
-        "Lithuania",
-        "Iceland",
-        "Egyesült Arab Emírségek",
-        "Bulgaria",
-        "Írország",
-        "Ausztrália",
-        "Slovenia",
-        "Hongkong",
-        "Finnország",
-        "Törökország",
-        "Katar",
-        "Malajzia",
-        "Fülöp-szigetek",
-        "Romania",
-        "Thaiföld",
-        "Kolumbia",
-        "Ukrajna",
-        "Szingapúr",
-        "Morocco",
-        "Szlovákia"
-      ],
-      "features": [
-        {
-          "cim": "Security Improvements",
-          "leiras": "This update includes important security fixes and improvements.",
-          "cim_hu": "Biztonsági fejlesztések",
-          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
-          "customer_version": "2026.38.3.2"
-        }
-      ],
-      "feature_cimek": [
-        "Biztonsági fejlesztések"
       ]
     }
   ]
