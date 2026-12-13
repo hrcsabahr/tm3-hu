@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-12T02:44:09.000000Z",
+    "updated": "2026-12-13T18:29:32.000000Z",
     "forras": "Teslascope publikus API (teslascope.com/api/software)",
     "megjegyzes": "Automatikusan frissül GitHub Actions cron-nal (naponta). A flotta-adatok (darab, %) a Teslascope közösségi flottájából származnak; az európai/magyar rollout ettől eltérhet."
   },
@@ -10,11 +10,11 @@
     "fsd": null,
     "fsd_hw3": null,
     "fsd_hw4": null,
-    "flotta_db": 38,
-    "flotta_osszes": 3630,
-    "flotta_pct": 1.0,
+    "flotta_db": 47,
+    "flotta_osszes": 3648,
+    "flotta_pct": 1.3,
     "rollout": {
-      "teljes": 4,
+      "teljes": 13,
       "elérhető": 0,
       "letöltés": 0,
       "telepítés": 0
@@ -25,13 +25,21 @@
       "Olaszország",
       "Belgium",
       "Dánia",
+      "Estonia",
+      "Lithuania",
       "Szlovákia",
       "Finnország",
-      "Estonia",
       "Croatia",
-      "Lithuania"
+      "Slovenia"
     ],
     "features": [
+      {
+        "cim": "Minor Fixes",
+        "leiras": "This release contains minor fixes and improvements",
+        "cim_hu": "Kisebb javítások",
+        "leiras_hu": "Ez a kiadás kisebb javításokat és fejlesztéseket tartalmaz.",
+        "customer_version": "2026.45.3.1"
+      },
       {
         "cim": "Tesla Assisted Driving",
         "leiras": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and objects, make left and right turns and stop at your destination. You and anyone you authorize must use additional caution and remain attentive. It does not make your vehicle autonomous. Do not become complacent.  \n\nTesla Assisted Driving is enabled on your vehicle. To use the feature, first watch the tutorial and take the quiz, available in the Assisted Driving App or in Control > Assisted Driving. Then press the Start Assisted Driving button on the UI, or press the right scroll wheel button once. You can disable Tesla Assisted Driving in Assisted Driving Settings.",
@@ -48,6 +56,7 @@
       }
     ],
     "feature_cimek": [
+      "Kisebb javítások",
       "Tesla Asszisztált Vezetés",
       "Tesla Assisted Driving v14.3.13"
     ]
@@ -59,23 +68,27 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 19,
-      "flotta_osszes": 3630,
-      "flotta_pct": 0.5,
+      "flotta_db": 30,
+      "flotta_osszes": 3648,
+      "flotta_pct": 0.8,
       "rollout": {
-        "teljes": 20,
-        "elérhető": 1,
+        "teljes": 6,
+        "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
       },
       "orszagok": [
         "USA",
+        "Franciaország",
         "Németország",
         "Olaszország",
         "Unknown",
-        "Franciaország",
         "Ausztria",
-        "Egyesült Királyság"
+        "Egyesült Királyság",
+        "Lengyelország",
+        "Svájc",
+        "Tajvan",
+        "Svédország"
       ],
       "features": [
         {
@@ -135,6 +148,13 @@
           "customer_version": "2026.44.25"
         },
         {
+          "cim": "Rear and Side Camera View",
+          "leiras": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the rear-facing camera button on the steering wheel. Tap the rear camera view to add the side cameras. To show the rear camera automatically in Drive, set Rear View Camera to Auto.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25"
+        },
+        {
           "cim": "Roadster Stunt Arena",
           "leiras": "Roadster Stunt Arena is now in Arcade. Hover with thrusters, ride walls, and jump over cars in the arena. Play using the touchscreen or a controller while your Tesla is in Park.",
           "cim_hu": null,
@@ -144,6 +164,13 @@
         {
           "cim": "Santa Mode",
           "leiras": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25"
+        },
+        {
+          "cim": "Seat, Steering, and Mirror Controls",
+          "leiras": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
           "cim_hu": null,
           "leiras_hu": null,
           "customer_version": "2026.44.25"
@@ -184,6 +211,13 @@
           "customer_version": "2026.44.25"
         },
         {
+          "cim": "Turn Off Rear Display",
+          "leiras": "To turn off the rear display completely, tap Lock Rear Display, then tap the power button. The rear display shows a lock message, then turns off. It turns back on when you unlock it.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25"
+        },
+        {
           "cim": "XL Text Size",
           "leiras": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English.",
           "cim_hu": null,
@@ -200,28 +234,31 @@
         "Minor Updates",
         "Mobile App Game Controller",
         "Paint Shop Decals",
+        "Rear and Side Camera View",
         "Roadster Stunt Arena",
         "Santa Mode",
+        "Seat, Steering, and Mirror Controls",
         "Biztonsági fejlesztések",
         "SiriusXM",
         "Spotify",
         "TIDAL",
         "Toybox Sound Effects",
+        "Turn Off Rear Display",
         "XL Text Size"
       ]
     },
     {
       "version": "2026.44.3.2",
       "datum": "2026-12-02",
-      "fsd": "HW4 14.3.13",
-      "fsd_hw3": null,
+      "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
+      "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 713,
-      "flotta_osszes": 3630,
-      "flotta_pct": 19.6,
+      "flotta_db": 751,
+      "flotta_osszes": 3648,
+      "flotta_pct": 20.6,
       "rollout": {
-        "teljes": 103,
-        "elérhető": 5,
+        "teljes": 80,
+        "elérhető": 6,
         "letöltés": 6,
         "telepítés": 1
       },
@@ -229,36 +266,37 @@
         "USA",
         "Egyesült Királyság",
         "Kanada",
-        "Németország",
         "Franciaország",
+        "Németország",
         "Hollandia",
         "Svájc",
         "Dánia",
         "Spanyolország",
+        "Belgium",
         "Ausztria",
         "Lengyelország",
-        "Norvégia",
         "Tajvan",
-        "Belgium",
+        "Ukrajna",
+        "Norvégia",
         "Csehország",
         "Olaszország",
-        "Ukrajna",
-        "Svédország",
         "Magyarország",
+        "Svédország",
         "Írország",
+        "Iceland",
         "Portugal",
         "Lithuania",
         "Izrael",
-        "Iceland",
-        "Malajzia",
-        "Hongkong",
+        "Törökország",
         "Unknown",
+        "Malajzia",
         "Bulgaria",
+        "Hongkong",
         "Szlovákia",
         "Mexikó",
-        "Törökország",
         "Kolumbia",
-        "Szingapúr"
+        "Szingapúr",
+        "Thaiföld"
       ],
       "features": [
         {
@@ -280,7 +318,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 132,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 3.6,
       "rollout": {
         "teljes": 1,
@@ -333,7 +371,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -352,8 +390,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 541,
-      "flotta_osszes": 3630,
-      "flotta_pct": 14.9,
+      "flotta_osszes": 3648,
+      "flotta_pct": 14.8,
       "rollout": {
         "teljes": 8,
         "elérhető": 1,
@@ -468,10 +506,10 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 51,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 1.4,
       "rollout": {
-        "teljes": 2,
+        "teljes": 1,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -524,7 +562,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 3597,
+      "flotta_osszes": 3635,
       "flotta_pct": 1.2,
       "rollout": {
         "teljes": 0,
@@ -562,7 +600,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -581,7 +619,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -599,11 +637,11 @@
       "fsd": "HW4 15.0.3",
       "fsd_hw3": null,
       "fsd_hw4": "15.0.3",
-      "flotta_db": 391,
-      "flotta_osszes": 3630,
+      "flotta_db": 393,
+      "flotta_osszes": 3648,
       "flotta_pct": 10.8,
       "rollout": {
-        "teljes": 19,
+        "teljes": 17,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -625,8 +663,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.2",
       "flotta_db": 31,
-      "flotta_osszes": 3630,
-      "flotta_pct": 0.9,
+      "flotta_osszes": 3648,
+      "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
         "elérhető": 0,
@@ -646,8 +684,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 3630,
-      "flotta_pct": 0.9,
+      "flotta_osszes": 3648,
+      "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
         "elérhető": 0,
@@ -667,7 +705,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -686,8 +724,8 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 140,
-      "flotta_osszes": 3630,
-      "flotta_pct": 3.9,
+      "flotta_osszes": 3648,
+      "flotta_pct": 3.8,
       "rollout": {
         "teljes": 6,
         "elérhető": 0,
@@ -718,10 +756,10 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 356,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 9.8,
       "rollout": {
-        "teljes": 9,
+        "teljes": 8,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 0
@@ -788,8 +826,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 681,
-      "flotta_osszes": 3630,
-      "flotta_pct": 18.8,
+      "flotta_osszes": 3648,
+      "flotta_pct": 18.7,
       "rollout": {
         "teljes": 8,
         "elérhető": 0,
@@ -846,8 +884,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 606,
-      "flotta_osszes": 3630,
-      "flotta_pct": 16.7,
+      "flotta_osszes": 3648,
+      "flotta_pct": 16.6,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
@@ -904,8 +942,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 1029,
-      "flotta_osszes": 3630,
-      "flotta_pct": 28.3,
+      "flotta_osszes": 3648,
+      "flotta_pct": 28.2,
       "rollout": {
         "teljes": 5,
         "elérhető": 0,
@@ -1003,7 +1041,7 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 93,
-      "flotta_osszes": 3597,
+      "flotta_osszes": 3635,
       "flotta_pct": 2.6,
       "rollout": {
         "teljes": 0,
@@ -1092,7 +1130,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.12",
       "flotta_db": 152,
-      "flotta_osszes": 3630,
+      "flotta_osszes": 3648,
       "flotta_pct": 4.2,
       "rollout": {
         "teljes": 2,
