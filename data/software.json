@@ -11,7 +11,7 @@
     "fsd_hw3": null,
     "fsd_hw4": null,
     "flotta_db": 52,
-    "flotta_osszes": 3750,
+    "flotta_osszes": 3787,
     "flotta_pct": 1.4,
     "rollout": {
       "teljes": 8,
@@ -68,19 +68,20 @@
       "fsd": "HW4 15.1.2",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.2",
-      "flotta_db": 46,
-      "flotta_osszes": 3750,
-      "flotta_pct": 1.2,
+      "flotta_db": 161,
+      "flotta_osszes": 3787,
+      "flotta_pct": 4.3,
       "rollout": {
-        "teljes": 124,
-        "elérhető": 2,
-        "letöltés": 1,
-        "telepítés": 2
+        "teljes": 27,
+        "elérhető": 1,
+        "letöltés": 0,
+        "telepítés": 0
       },
       "orszagok": [
         "USA",
         "Kanada",
-        "Puerto Rico"
+        "Puerto Rico",
+        "Mexikó"
       ],
       "features": [
         {
@@ -174,8 +175,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.1",
       "flotta_db": 17,
-      "flotta_osszes": 3750,
-      "flotta_pct": 0.5,
+      "flotta_osszes": 3787,
+      "flotta_pct": 0.4,
       "rollout": {
         "teljes": 0,
         "elérhető": 0,
@@ -269,31 +270,32 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 234,
-      "flotta_osszes": 3750,
-      "flotta_pct": 6.2,
+      "flotta_db": 302,
+      "flotta_osszes": 3787,
+      "flotta_pct": 8.0,
       "rollout": {
-        "teljes": 60,
+        "teljes": 87,
         "elérhető": 2,
         "letöltés": 2,
-        "telepítés": 0
+        "telepítés": 1
       },
       "orszagok": [
         "USA",
         "Egyesült Királyság",
+        "Kanada",
         "Franciaország",
         "Németország",
-        "Kanada",
+        "Dánia",
         "Svájc",
         "Ausztria",
         "Hollandia",
-        "Lengyelország",
-        "Dánia",
-        "Tajvan",
-        "Spanyolország",
-        "Norvégia",
-        "Svédország",
         "Olaszország",
+        "Spanyolország",
+        "Tajvan",
+        "Lengyelország",
+        "Svédország",
+        "Norvégia",
+        "Portugal",
         "Magyarország",
         "Csehország",
         "Unknown"
@@ -461,14 +463,14 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 792,
-      "flotta_osszes": 3750,
-      "flotta_pct": 21.1,
+      "flotta_db": 812,
+      "flotta_osszes": 3787,
+      "flotta_pct": 21.4,
       "rollout": {
-        "teljes": 88,
-        "elérhető": 8,
-        "letöltés": 5,
-        "telepítés": 2
+        "teljes": 69,
+        "elérhető": 5,
+        "letöltés": 4,
+        "telepítés": 1
       },
       "orszagok": [
         "USA",
@@ -497,11 +499,12 @@
         "Izrael",
         "Mexikó",
         "Törökország",
+        "Dél-Korea",
         "Thaiföld",
+        "Katar",
         "Szingapúr",
         "Fülöp-szigetek",
         "Kolumbia",
-        "Dél-Korea",
         "Hongkong",
         "Malajzia",
         "Unknown",
@@ -528,10 +531,10 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 132,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 3.5,
       "rollout": {
-        "teljes": 1,
+        "teljes": 0,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -581,7 +584,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -600,8 +603,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 541,
-      "flotta_osszes": 3750,
-      "flotta_pct": 14.4,
+      "flotta_osszes": 3787,
+      "flotta_pct": 14.3,
       "rollout": {
         "teljes": 6,
         "elérhető": 1,
@@ -716,8 +719,8 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 51,
-      "flotta_osszes": 3750,
-      "flotta_pct": 1.4,
+      "flotta_osszes": 3787,
+      "flotta_pct": 1.3,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
@@ -772,7 +775,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 3721,
+      "flotta_osszes": 3770,
       "flotta_pct": 1.1,
       "rollout": {
         "teljes": 0,
@@ -810,7 +813,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -829,7 +832,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -848,7 +851,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -866,8 +869,8 @@
       "fsd": "HW4 15.0.3",
       "fsd_hw3": null,
       "fsd_hw4": "15.0.3",
-      "flotta_db": 399,
-      "flotta_osszes": 3750,
+      "flotta_db": 401,
+      "flotta_osszes": 3787,
       "flotta_pct": 10.6,
       "rollout": {
         "teljes": 15,
@@ -892,7 +895,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.2",
       "flotta_db": 31,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
@@ -913,7 +916,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
@@ -934,7 +937,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3750,
+      "flotta_osszes": 3787,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -953,7 +956,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 140,
-      "flotta_osszes": 3749,
+      "flotta_osszes": 3787,
       "flotta_pct": 3.7,
       "rollout": {
         "teljes": 6,
@@ -985,10 +988,10 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 356,
-      "flotta_osszes": 3749,
-      "flotta_pct": 9.5,
+      "flotta_osszes": 3787,
+      "flotta_pct": 9.4,
       "rollout": {
-        "teljes": 8,
+        "teljes": 7,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 0
@@ -1054,9 +1057,9 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 684,
-      "flotta_osszes": 3750,
-      "flotta_pct": 18.2,
+      "flotta_db": 685,
+      "flotta_osszes": 3787,
+      "flotta_pct": 18.1,
       "rollout": {
         "teljes": 7,
         "elérhető": 0,
@@ -1113,8 +1116,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 606,
-      "flotta_osszes": 3749,
-      "flotta_pct": 16.2,
+      "flotta_osszes": 3787,
+      "flotta_pct": 16.0,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
