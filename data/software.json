@@ -11,7 +11,7 @@
     "fsd_hw3": null,
     "fsd_hw4": null,
     "flotta_db": 52,
-    "flotta_osszes": 3787,
+    "flotta_osszes": 3825,
     "flotta_pct": 1.4,
     "rollout": {
       "teljes": 8,
@@ -68,25 +68,33 @@
       "fsd": "HW4 15.1.2",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.2",
-      "flotta_db": 161,
-      "flotta_osszes": 3787,
-      "flotta_pct": 4.3,
+      "flotta_db": 540,
+      "flotta_osszes": 3825,
+      "flotta_pct": 14.1,
       "rollout": {
-        "teljes": 27,
+        "teljes": 105,
         "elérhető": 1,
-        "letöltés": 0,
-        "telepítés": 0
+        "letöltés": 4,
+        "telepítés": 1
       },
       "orszagok": [
         "USA",
         "Kanada",
         "Puerto Rico",
+        "Unknown",
         "Mexikó"
       ],
       "features": [
         {
           "cim": "Bike Rack Mode",
           "leiras": "With Bike Rack Mode, you can now engage FSD (Supervised) when a bike rack or similar hitch accessory is installed. When Bike Rack Mode is enabled, FSD (Supervised) pulls over near your destination and does not reverse. Autopark, Summon, and Backup chimes and warnings will be disabled.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Disney+",
+          "leiras": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
           "cim_hu": null,
           "leiras_hu": null,
           "customer_version": "2026.44.25.7"
@@ -99,8 +107,43 @@
           "customer_version": "2026.44.25.7"
         },
         {
+          "cim": "Grok Bots",
+          "leiras": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Grok Text Messaging",
+          "leiras": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "HBO Max",
+          "leiras": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
           "cim": "Holiday Update",
           "leiras": "Swipe up to see your new features in the 2026 Holiday Update.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Minor Updates",
+          "leiras": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination.\n- Controls Search. Search in Controls now shows apps in the top results.\n- Save Games to Profile. Chess, Backgammon, and 2048 now save your progress to your profile, so you can sign in to continue your game in any Tesla.\n- Dictation Language. Choose from more languages for keyboard dictation with the Dictation Language setting in Controls > Display.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Mobile App Game Controller",
+          "leiras": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
           "cim_hu": null,
           "leiras_hu": null,
           "customer_version": "2026.44.25.7"
@@ -120,6 +163,27 @@
           "customer_version": "2026.44.25.7"
         },
         {
+          "cim": "Roadster Stunt Arena",
+          "leiras": "Roadster Stunt Arena is now in Arcade. Hover with thrusters, ride walls, and jump over cars in the arena. Play using the touchscreen or a controller while your Tesla is in Park.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Santa Mode",
+          "leiras": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Seat, Steering, and Mirror Controls",
+          "leiras": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
           "cim": "Security Improvements",
           "leiras": "This update includes important security fixes and improvements.",
           "cim_hu": "Biztonsági fejlesztések",
@@ -127,8 +191,22 @@
           "customer_version": "2026.44.25.7"
         },
         {
+          "cim": "SiriusXM",
+          "leiras": "The SiriusXM Sports section now shows live score updates while you listen to a game, and features a new layout.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
           "cim": "Speed Camera Slowdown",
           "leiras": "FSD (Supervised) can now slow down when it detects a speed camera. Press the accelerator or increase your speed profile to cancel the slowdown. If you cancel twice at the same camera, your Tesla saves that location and will not slow down there again.\n\nTo remove saved cameras, go to Controls > Service > Manage Saved Locations.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Spotify",
+          "leiras": "Listen to music with AI DJ in Spotify, where available, and filter your Home page by media type.",
           "cim_hu": null,
           "leiras_hu": null,
           "customer_version": "2026.44.25.7"
@@ -141,8 +219,22 @@
           "customer_version": "2026.44.25.7"
         },
         {
+          "cim": "TIDAL",
+          "leiras": "TIDAL has a redesigned app. Find personalized mixes on Home, and your playlists (now with folders), albums, artists, and songs in Collection. Enjoy gapless playback, and swipe right on a song to add it to your queue. Downloads now save to a USB drive formatted in your Tesla, and you can manage them in the Downloads tab. Music downloaded with the previous TIDAL app needs to be downloaded again. Requires a TIDAL subscription.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
           "cim": "Toybox Sound Effects",
           "leiras": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.7"
+        },
+        {
+          "cim": "Turn Off Rear Display",
+          "leiras": "To turn off the rear display completely, tap Lock Rear Display, then tap the power button. The rear display shows a lock message, then turns off. It turns back on when you unlock it.",
           "cim_hu": null,
           "leiras_hu": null,
           "customer_version": "2026.44.25.7"
@@ -157,14 +249,27 @@
       ],
       "feature_cimek": [
         "Bike Rack Mode",
+        "Disney+",
         "FSD (Supervised) v15.1.2",
+        "Grok Bots",
+        "Grok Text Messaging",
+        "HBO Max",
         "Holiday Update",
+        "Minor Updates",
+        "Mobile App Game Controller",
         "Paint Shop Decals",
         "Rear and Side Camera View",
+        "Roadster Stunt Arena",
+        "Santa Mode",
+        "Seat, Steering, and Mirror Controls",
         "Biztonsági fejlesztések",
+        "SiriusXM",
         "Speed Camera Slowdown",
+        "Spotify",
         "Tesla Reality View",
+        "TIDAL",
         "Toybox Sound Effects",
+        "Turn Off Rear Display",
         "XL Text Size"
       ]
     },
@@ -175,7 +280,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.1",
       "flotta_db": 17,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.4,
       "rollout": {
         "teljes": 0,
@@ -270,14 +375,14 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 302,
-      "flotta_osszes": 3787,
-      "flotta_pct": 8.0,
+      "flotta_db": 393,
+      "flotta_osszes": 3825,
+      "flotta_pct": 10.3,
       "rollout": {
-        "teljes": 87,
-        "elérhető": 2,
+        "teljes": 139,
+        "elérhető": 3,
         "letöltés": 2,
-        "telepítés": 1
+        "telepítés": 0
       },
       "orszagok": [
         "USA",
@@ -285,20 +390,25 @@
         "Kanada",
         "Franciaország",
         "Németország",
-        "Dánia",
-        "Svájc",
-        "Ausztria",
         "Hollandia",
-        "Olaszország",
+        "Ausztria",
+        "Svájc",
+        "Dánia",
         "Spanyolország",
-        "Tajvan",
         "Lengyelország",
-        "Svédország",
+        "Tajvan",
+        "Olaszország",
         "Norvégia",
-        "Portugal",
-        "Magyarország",
         "Csehország",
-        "Unknown"
+        "Svédország",
+        "Magyarország",
+        "Portugal",
+        "Belgium",
+        "Unknown",
+        "Ukrajna",
+        "Katar",
+        "Bulgaria",
+        "Törökország"
       ],
       "features": [
         {
@@ -463,12 +573,12 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 812,
-      "flotta_osszes": 3787,
+      "flotta_db": 820,
+      "flotta_osszes": 3825,
       "flotta_pct": 21.4,
       "rollout": {
-        "teljes": 69,
-        "elérhető": 5,
+        "teljes": 59,
+        "elérhető": 4,
         "letöltés": 4,
         "telepítés": 1
       },
@@ -482,34 +592,35 @@
         "Svájc",
         "Dánia",
         "Spanyolország",
-        "Ausztria",
-        "Lengyelország",
-        "Belgium",
         "Norvégia",
+        "Belgium",
+        "Lengyelország",
+        "Ausztria",
         "Ukrajna",
         "Tajvan",
-        "Csehország",
         "Olaszország",
         "Magyarország",
         "Svédország",
-        "Írország",
-        "Iceland",
-        "Portugal",
-        "Lithuania",
-        "Izrael",
-        "Mexikó",
-        "Törökország",
+        "Csehország",
         "Dél-Korea",
+        "Mexikó",
+        "Izrael",
+        "Lithuania",
+        "Portugal",
+        "Iceland",
+        "Törökország",
+        "Írország",
         "Thaiföld",
-        "Katar",
-        "Szingapúr",
-        "Fülöp-szigetek",
-        "Kolumbia",
         "Hongkong",
+        "Fülöp-szigetek",
+        "Katar",
+        "Romania",
+        "Szingapúr",
+        "Kolumbia",
+        "Szlovákia",
         "Malajzia",
         "Unknown",
-        "Bulgaria",
-        "Szlovákia"
+        "Bulgaria"
       ],
       "features": [
         {
@@ -531,7 +642,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 132,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 3.5,
       "rollout": {
         "teljes": 0,
@@ -584,7 +695,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -602,9 +713,9 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 541,
-      "flotta_osszes": 3787,
-      "flotta_pct": 14.3,
+      "flotta_db": 542,
+      "flotta_osszes": 3825,
+      "flotta_pct": 14.2,
       "rollout": {
         "teljes": 6,
         "elérhető": 1,
@@ -719,7 +830,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 51,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 1.3,
       "rollout": {
         "teljes": 1,
@@ -775,7 +886,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 3770,
+      "flotta_osszes": 3822,
       "flotta_pct": 1.1,
       "rollout": {
         "teljes": 0,
@@ -813,7 +924,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -832,7 +943,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -851,7 +962,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -870,10 +981,10 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.3",
       "flotta_db": 401,
-      "flotta_osszes": 3787,
-      "flotta_pct": 10.6,
+      "flotta_osszes": 3825,
+      "flotta_pct": 10.5,
       "rollout": {
-        "teljes": 15,
+        "teljes": 11,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -895,7 +1006,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.2",
       "flotta_db": 31,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
@@ -916,7 +1027,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
@@ -937,7 +1048,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -956,7 +1067,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 140,
-      "flotta_osszes": 3787,
+      "flotta_osszes": 3825,
       "flotta_pct": 3.7,
       "rollout": {
         "teljes": 6,
@@ -988,10 +1099,10 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 356,
-      "flotta_osszes": 3787,
-      "flotta_pct": 9.4,
+      "flotta_osszes": 3825,
+      "flotta_pct": 9.3,
       "rollout": {
-        "teljes": 7,
+        "teljes": 6,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 0
@@ -1058,8 +1169,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 685,
-      "flotta_osszes": 3787,
-      "flotta_pct": 18.1,
+      "flotta_osszes": 3825,
+      "flotta_pct": 17.9,
       "rollout": {
         "teljes": 7,
         "elérhető": 0,
@@ -1116,8 +1227,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 606,
-      "flotta_osszes": 3787,
-      "flotta_pct": 16.0,
+      "flotta_osszes": 3825,
+      "flotta_pct": 15.8,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
