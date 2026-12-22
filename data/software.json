@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-20T17:54:59.000000Z",
+    "updated": "2026-12-22T12:06:11.000000Z",
     "forras": "Teslascope publikus API (teslascope.com/api/software)",
     "megjegyzes": "Automatikusan frissül GitHub Actions cron-nal (naponta). A flotta-adatok (darab, %) a Teslascope közösségi flottájából származnak; az európai/magyar rollout ettől eltérhet."
   },
@@ -10,11 +10,11 @@
     "fsd": null,
     "fsd_hw3": null,
     "fsd_hw4": null,
-    "flotta_db": 54,
-    "flotta_osszes": 3834,
+    "flotta_db": 55,
+    "flotta_osszes": 3845,
     "flotta_pct": 1.4,
     "rollout": {
-      "teljes": 6,
+      "teljes": 5,
       "elérhető": 0,
       "letöltés": 0,
       "telepítés": 0
@@ -68,16 +68,18 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 0,
-      "flotta_osszes": 3834,
+      "flotta_db": 1,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.0,
       "rollout": {
-        "teljes": 1,
+        "teljes": 0,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
       },
-      "orszagok": [],
+      "orszagok": [
+        "Unknown"
+      ],
       "features": [],
       "feature_cimek": []
     },
@@ -87,18 +89,19 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 59,
-      "flotta_osszes": 3834,
-      "flotta_pct": 1.5,
+      "flotta_db": 71,
+      "flotta_osszes": 3845,
+      "flotta_pct": 1.8,
       "rollout": {
-        "teljes": 12,
+        "teljes": 1,
         "elérhető": 0,
         "letöltés": 0,
-        "telepítés": 1
+        "telepítés": 0
       },
       "orszagok": [
         "Ausztrália",
-        "Új-Zéland"
+        "Új-Zéland",
+        "Unknown"
       ],
       "features": [
         {
@@ -295,19 +298,21 @@
       "fsd": "HW4 15.1.3",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.3",
-      "flotta_db": 316,
-      "flotta_osszes": 3834,
-      "flotta_pct": 8.2,
+      "flotta_db": 559,
+      "flotta_osszes": 3845,
+      "flotta_pct": 14.5,
       "rollout": {
-        "teljes": 158,
-        "elérhető": 1,
-        "letöltés": 2,
+        "teljes": 235,
+        "elérhető": 4,
+        "letöltés": 7,
         "telepítés": 2
       },
       "orszagok": [
         "USA",
         "Kanada",
-        "Puerto Rico"
+        "Puerto Rico",
+        "Mexikó",
+        "Unknown"
       ],
       "features": [
         {
@@ -504,13 +509,13 @@
       "fsd": "HW4 15.1.2",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.2",
-      "flotta_db": 767,
-      "flotta_osszes": 3834,
+      "flotta_db": 768,
+      "flotta_osszes": 3845,
       "flotta_pct": 20.0,
       "rollout": {
-        "teljes": 22,
+        "teljes": 14,
         "elérhető": 1,
-        "letöltés": 2,
+        "letöltés": 1,
         "telepítés": 0
       },
       "orszagok": [
@@ -716,7 +721,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.1",
       "flotta_db": 17,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.4,
       "rollout": {
         "teljes": 0,
@@ -808,30 +813,41 @@
     {
       "version": "2026.44.25.2",
       "datum": "2026-12-20",
-      "fsd": "HW4 14.3.13",
-      "fsd_hw3": null,
+      "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
+      "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 155,
-      "flotta_osszes": 3834,
-      "flotta_pct": 4.0,
+      "flotta_db": 387,
+      "flotta_osszes": 3845,
+      "flotta_pct": 10.1,
       "rollout": {
-        "teljes": 175,
-        "elérhető": 8,
-        "letöltés": 3,
+        "teljes": 164,
+        "elérhető": 5,
+        "letöltés": 5,
         "telepítés": 1
       },
       "orszagok": [
         "USA",
-        "Németország",
         "Egyesült Királyság",
         "Kanada",
+        "Németország",
         "Svájc",
-        "Spanyolország",
         "Franciaország",
-        "Dánia",
-        "Hollandia",
-        "Olaszország",
+        "Spanyolország",
+        "Lengyelország",
         "Ausztria",
+        "Olaszország",
+        "Hollandia",
+        "Dánia",
+        "Tajvan",
+        "Magyarország",
+        "Csehország",
+        "Bulgaria",
+        "Ukrajna",
+        "Mexikó",
+        "Katar",
+        "Iceland",
+        "Norvégia",
+        "Svédország",
         "Szlovákia"
       ],
       "features": [
@@ -913,6 +929,13 @@
           "customer_version": "2026.44.25.2"
         },
         {
+          "cim": "Seat and Mirror Controls",
+          "leiras": "Seat and side mirror controls are redesigned with new on-screen directional pads for both front seats and on-screen touch pads to adjust each side mirror.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.2"
+        },
+        {
           "cim": "Seat, Steering, and Mirror Controls",
           "leiras": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
           "cim_hu": null,
@@ -981,6 +1004,7 @@
         "Rear and Side Camera View",
         "Roadster Stunt Arena",
         "Santa Mode",
+        "Seat and Mirror Controls",
         "Seat, Steering, and Mirror Controls",
         "Biztonsági fejlesztések",
         "SiriusXM",
@@ -997,11 +1021,11 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 150,
-      "flotta_osszes": 3834,
-      "flotta_pct": 3.9,
+      "flotta_db": 156,
+      "flotta_osszes": 3845,
+      "flotta_pct": 4.1,
       "rollout": {
-        "teljes": 19,
+        "teljes": 6,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -1203,13 +1227,13 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 501,
-      "flotta_osszes": 3834,
-      "flotta_pct": 13.1,
+      "flotta_db": 507,
+      "flotta_osszes": 3845,
+      "flotta_pct": 13.2,
       "rollout": {
-        "teljes": 21,
+        "teljes": 12,
         "elérhető": 1,
-        "letöltés": 1,
+        "letöltés": 0,
         "telepítés": 0
       },
       "orszagok": [
@@ -1221,8 +1245,8 @@
         "Hollandia",
         "Dánia",
         "Svájc",
-        "Ausztria",
         "Belgium",
+        "Ausztria",
         "Spanyolország",
         "Lengyelország",
         "Olaszország",
@@ -1232,16 +1256,17 @@
         "Tajvan",
         "Magyarország",
         "Portugal",
+        "Törökország",
         "Ukrajna",
         "Katar",
         "Bulgaria",
-        "Törökország",
         "Unknown",
         "Szlovákia",
         "Lithuania",
         "Izrael",
         "Írország",
-        "Szingapúr"
+        "Szingapúr",
+        "Morocco"
       ],
       "features": [
         {
@@ -1406,13 +1431,13 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 845,
-      "flotta_osszes": 3834,
+      "flotta_db": 846,
+      "flotta_osszes": 3845,
       "flotta_pct": 22.0,
       "rollout": {
-        "teljes": 44,
+        "teljes": 33,
         "elérhető": 3,
-        "letöltés": 5,
+        "letöltés": 4,
         "telepítés": 1
       },
       "orszagok": [
@@ -1476,7 +1501,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 132,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 3.4,
       "rollout": {
         "teljes": 0,
@@ -1529,7 +1554,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -1548,7 +1573,7 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 542,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 14.1,
       "rollout": {
         "teljes": 6,
@@ -1664,7 +1689,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 51,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 1.3,
       "rollout": {
         "teljes": 1,
@@ -1720,7 +1745,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 42,
-      "flotta_osszes": 3824,
+      "flotta_osszes": 3845,
       "flotta_pct": 1.1,
       "rollout": {
         "teljes": 0,
@@ -1758,7 +1783,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -1777,7 +1802,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -1796,7 +1821,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -1815,8 +1840,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.3",
       "flotta_db": 401,
-      "flotta_osszes": 3834,
-      "flotta_pct": 10.5,
+      "flotta_osszes": 3845,
+      "flotta_pct": 10.4,
       "rollout": {
         "teljes": 5,
         "elérhető": 0,
@@ -1840,7 +1865,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.2",
       "flotta_db": 31,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
@@ -1861,7 +1886,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.0.1",
       "flotta_db": 31,
-      "flotta_osszes": 3834,
+      "flotta_osszes": 3845,
       "flotta_pct": 0.8,
       "rollout": {
         "teljes": 0,
