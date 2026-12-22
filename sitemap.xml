@@ -124,13 +124,13 @@
   </url>
   <url>
     <loc>https://www.tm3.hu/pages/szoftver.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.tm3.hu/assets/img/og-image.png</image:loc>
       <image:title>Tesla Model 3 szoftververziók · tm3.hu</image:title>
-      <image:caption>Legújabb Tesla szoftververzió és frissítések — release notes, FSD verzió, flotta-megoszlás. Óránként frissül.</image:caption>
+      <image:caption>Legújabb Tesla szoftververzió és frissítések — release notes, FSD verzió, flotta-megoszlás. Naponta frissül.</image:caption>
     </image:image>
     <xhtml:link rel="alternate" hreflang="hu" href="https://www.tm3.hu/pages/szoftver.html" />
   </url>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://www.tm3.hu/pages/kozosseg.html</loc>
-    <lastmod>2026-09-05</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -215,7 +215,7 @@
   </url>
   <url>
     <loc>https://www.tm3.hu/pages/gumi.html</loc>
-    <lastmod>2026-09-05</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
