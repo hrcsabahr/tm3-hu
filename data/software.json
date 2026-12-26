@@ -11,7 +11,7 @@
     "fsd_hw3": null,
     "fsd_hw4": null,
     "flotta_db": 1,
-    "flotta_osszes": 4002,
+    "flotta_osszes": 4031,
     "flotta_pct": 0.0,
     "rollout": {
       "teljes": 0,
@@ -42,13 +42,13 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 58,
-      "flotta_osszes": 4002,
-      "flotta_pct": 1.4,
+      "flotta_db": 78,
+      "flotta_osszes": 4031,
+      "flotta_pct": 1.9,
       "rollout": {
-        "teljes": 30,
+        "teljes": 24,
         "elérhető": 0,
-        "letöltés": 0,
+        "letöltés": 1,
         "telepítés": 1
       },
       "orszagok": [
@@ -56,15 +56,17 @@
         "Hollandia",
         "Csehország",
         "Belgium",
-        "Olaszország",
         "Svájc",
+        "Olaszország",
         "Dánia",
+        "Lithuania",
+        "Estonia",
+        "Unknown",
         "Finnország",
         "Spanyolország",
         "Szlovákia",
-        "Estonia",
         "Croatia",
-        "Lithuania"
+        "Slovenia"
       ],
       "features": [
         {
@@ -224,16 +226,165 @@
       ]
     },
     {
+      "version": "2026.45.25.2",
+      "datum": "2026-12-26",
+      "fsd": null,
+      "fsd_hw3": null,
+      "fsd_hw4": null,
+      "flotta_db": 0,
+      "flotta_osszes": 4029,
+      "flotta_pct": 0.0,
+      "rollout": {
+        "teljes": 1,
+        "elérhető": 0,
+        "letöltés": 0,
+        "telepítés": 0
+      },
+      "orszagok": [],
+      "features": [
+        {
+          "cim": "Disney+",
+          "leiras": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park.",
+          "cim_hu": "Disney+",
+          "leiras_hu": "Mostantól be tudsz jelentkezni a Disney+-ra a Tesla Theaterben. Parkoló állapotban a központi kijelzőn nézheted.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "FSD (Supervised) v14.2 Lite",
+          "leiras": "FSD (Supervised) v14.2 Lite includes:\n\n- Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that have been made to HW4 including Reinforcement Learning (RL) and offline models for HW3.\n- Improved both proactive and reactive responsiveness across a wide variety of categories including navigation handling, merges and forks, pedestrian interactions, traffic lights, and vehicle cut-in scenarios.\n- Improved general comfort in nominal scenarios through fewer false slowdowns, smoother steering and more consistent lane centering.\n- Introduced unparking and reversing capabilities.\n- Introduced Speed Profiles to further customize driving style preference.",
+          "cim_hu": "FSD (Felügyelt) v14.2 Lite",
+          "leiras_hu": "Az FSD (Felügyelt) v14.2 Lite újdonságai:\n- A HW4 V14 intelligenciáját átültettük a HW3-ba. Így a HW3 közvetlenül, a HW4 V14-et útmutatóként használva tanulja meg a helyzetek kezelését. Ez a folyamat felszabadítja a HW4-hez készült fejlesztéseket — köztük a megerősítéses tanulást (RL) és az offline modelleket — a HW3 számára.\n- Javult a proaktív és reaktív reagálókészség a helyzetek széles körében: navigációkezelés, sávváltás és elágazások, gyalogos-interakciók, jelzőlámpák és sávba beváltó (cut-in) helyzetek.\n- Javult az általános komfort a megszokott helyzetekben: kevesebb téves lassítás, simább kormányzás és egyenletesebb sávközépen tartás.\n- Új kiparkolási és tolatási képességek.\n- Új sebességprofilok a vezetési stílus további finomításához.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Grok Bots",
+          "leiras": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates.",
+          "cim_hu": "Grok Botok",
+          "leiras_hu": "Ha vannak Grok Botjaid, mostantól közvetlenül beszélhetsz velük. Koppints egy bot ikonjára a státuszsávban, hogy visszatérj hozzá a frissítésekért.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Grok Text Messaging",
+          "leiras": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
+          "cim_hu": "Grok szöveges üzenetek",
+          "leiras_hu": "Kérd meg a Grokot, hogy olvassa fel és küldjön szöveges üzeneteket, ha a telefonod Bluetooth-on csatlakozik, és az Üzenetek szinkronizálása be van kapcsolva. A kormány hanggombját megnyomva beszélhetsz a Grokkal. Nyomd meg újra a bezáráshoz, vagy nyomd hosszan a mikrofon némításához. A Grok hangját egy kibővített kínálatból választhatod ki. A Grok nem tárolja az üzeneteid tartalmát, hacsak nem kapcsolod be a Beszélgetés-előzmények mentését.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Holiday Update",
+          "leiras": "Swipe up to see your new features in the 2026 Holiday Update.",
+          "cim_hu": "Ünnepi frissítés",
+          "leiras_hu": "Húzz felfelé, hogy lásd az új funkciókat a 2026-os ünnepi frissítésben.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Minor Updates",
+          "leiras": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination.\n- Controls Search. Search in Controls now shows apps in the top results.\n- Save Games to Profile. Chess, Backgammon, and 2048 now save your progress to your profile, so you can sign in to continue your game in any Tesla.\n- Dictation Language. Choose from more languages for keyboard dictation with the Dictation Language setting in Controls > Display.",
+          "cim_hu": "Kisebb frissítések",
+          "leiras_hu": "- Navigációs fejlesztések. Húzz jobbra egy legutóbbi helyen vagy útvonal-megállón, hogy a kedvencek közé tedd. Húzz balra egy helyen a törléshez, vagy egy megállón, hogy eltávolítsd, ha az útvonalad több megállót tartalmaz. Ha az útvonalad időzónát keresztez, az érkezési idő mostantól a célállomás helyi idejét mutatja.\n- Vezérlés-keresés. A Vezérlés menü keresője mostantól az alkalmazásokat is a találatok élén mutatja.\n- Játékok mentése a profilba. A Sakk, a Backgammon és a 2048 mostantól a profilodba menti az állást, így bármelyik Teslába bejelentkezve folytathatod.\n- Diktálás nyelve. A Vezérlés > Kijelző menüben a Diktálás nyelve beállítással több nyelvet választhatsz a billentyűzet diktálásához.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Mobile App Game Controller",
+          "leiras": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
+          "cim_hu": "Mobilapp játékvezérlő",
+          "leiras_hu": "Mostantól a telefonodat játékkontrollerként használhatod az Arcade-ben, a Mobile App 4.63.5-ös vagy újabb verziójával. Az app emellett médiaalkalmazások keresését és a bejelentkezést, valamint a 2026-os Tesla Passport összegzést is kínálja.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Paint Shop Decals",
+          "leiras": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later.",
+          "cim_hu": "Paint Shop matricák",
+          "leiras_hu": "A Paint Shopban mostantól van Matricák fül, ahol matricákat adhatsz hozzá és testre szabhatod a megjelenésüket a Tesládon parkoló állapotban. Saját terveket a Mobile App Creations > Decals menüjéből tölthetsz fel. 4.63.5-ös vagy újabb verzió szükséges.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Santa Mode",
+          "leiras": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+          "cim_hu": "Mikulás mód",
+          "leiras_hu": "Hozd el az ünnepi hangulatot az új Mikulás móddal. A móka elkezdéséhez kapcsold be a Jingle All the Way-t, vagy egyszerűen mondd azt: „Ho Ho Ho”, majd koppints körbe a jeleneten, amíg a Teslád parkoló állapotban van. Kapcsold be a Spread Cheer-t, hogy ünnepi hangokkal köszöntsd az érkezőket. Élvezd az Elf Carnivalt, az új 2026-os ünnepi fény-show-t.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Security Improvements",
+          "leiras": "This update includes important security fixes and improvements.",
+          "cim_hu": "Biztonsági fejlesztések",
+          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Speed Profiles",
+          "leiras": "FSD (Supervised) will determine the appropriate speed based on a mix of driver profile, speed limit, and surrounding traffic. \n- Driver profile has a strong impact on behavior. The more assertive the profile, the higher the max speed.\n- Right scroll-wheel up/down will adjust the Speed Profile from SLOTH, CHILL, STANDARD, or HURRY.",
+          "cim_hu": "Sebességprofilok",
+          "leiras_hu": "Az FSD (Felügyelt) a vezetői profil, a sebességkorlát és a környező forgalom alapján határozza meg a megfelelő sebességet.\n- A vezetői profil erősen befolyásolja a viselkedést: minél magabiztosabb a profil, annál nagyobb a maximális sebesség.\n- A jobb oldali görgő fel/le a sebességprofilt állítja: SLOTH, CHILL, STANDARD vagy HURRY.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Spotify",
+          "leiras": "Listen to music with AI DJ in Spotify, where available, and filter your Home page by media type.",
+          "cim_hu": "Spotify",
+          "leiras_hu": "Hallgass zenét AI DJ-vel a Spotifyban, ahol elérhető, és szűrd a főoldalt médiatípus szerint.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Start Self-Driving from Park",
+          "leiras": "A button will appear on the screen when driver requirements are met. Driver requirements include (but are not limited to):\n- Driver is seated in driver's seat\n- Driver is buckled\n- Cabin Camera is unobstructed\n\nBrake Confirm requires the driver to press and release the brake pedal before FSD (Supervised) can be activated. When Brake Confirm is disabled, pressing the button will allow Self-Driving to apply the brakes and engage FSD (Supervised). If driver detection requirements are not met or if FSD (Supervised) does not detect a driver, you will be required to press and release the brake pedal to confirm. You can enable Brake Confirm in Self-Driving > Brake Confirm. \n\nThis feature does not make your vehicle autonomous and you must remain attentive and be ready to take over at any time. Only a licensed driver authorized to operate the vehicle should be allowed access to the driver's seat position any time the vehicle is not in Theater or Arcade modes.",
+          "cim_hu": "Önvezetés indítása parkoló állapotból",
+          "leiras_hu": "A gomb akkor jelenik meg a képernyőn, ha a vezetőre vonatkozó feltételek teljesülnek. A feltételek (többek között):\n- A vezető a vezetőülésben ül\n- A vezető be van kötve\n- Az utastéri kamera látóterét semmi nem takarja\n\nA Fék-visszaigazolás megköveteli, hogy a vezető megnyomja és elengedje a fékpedált, mielőtt az FSD (Felügyelt) aktiválható. Ha a Fék-visszaigazolás ki van kapcsolva, a gomb megnyomásával az önvezetés fékezhet és aktiválhatja az FSD-t (Felügyelt). Ha a vezetőfelismerés feltételei nem teljesülnek, vagy az FSD (Felügyelt) nem érzékeli a vezetőt, meg kell nyomnod és el kell engedned a fékpedált a megerősítéshez. A Fék-visszaigazolást az Önvezetés > Fék-visszaigazolás menüben kapcsolhatod be.\n\nEz a funkció nem teszi önvezetővé az autót, és folyamatosan figyelned kell, készen arra, hogy bármikor átvedd az irányítást. Csak a jármű vezetésére jogosult, érvényes jogosítvánnyal rendelkező személy foglalhatja el a vezetőülést, amíg a jármű nincs Színház vagy Játéktermi módban.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "Toybox Sound Effects",
+          "leiras": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on.",
+          "cim_hu": "Toybox hangeffektek",
+          "leiras_hu": "Mostantól kikapcsolhatod a témázott hangeffekteket (például index- és zárhangok), miközben a Halloween mód, a Mikulás mód vagy a Tron mód be van kapcsolva.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "UI Improvements",
+          "leiras": "Adjust settings like the Speed Profile directly from the Self-Driving visualization on the center display.",
+          "cim_hu": "Kezelőfelület-fejlesztések",
+          "leiras_hu": "Állítsd be a sebességprofilt közvetlenül a központi kijelző önvezetés-vizualizációjából.",
+          "customer_version": "2026.45.25.2"
+        },
+        {
+          "cim": "XL Text Size",
+          "leiras": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English.",
+          "cim_hu": "XL szövegméret",
+          "leiras_hu": "Mostantól XL-re állíthatod a szövegméretet, ami a Nagy (Large) méretnél is nagyobb. Parkoló állapotban állíthatod át. Csak akkor elérhető, ha a képernyő nyelve angol.",
+          "customer_version": "2026.45.25.2"
+        }
+      ],
+      "feature_cimek": [
+        "Disney+",
+        "FSD (Felügyelt) v14.2 Lite",
+        "Grok Botok",
+        "Grok szöveges üzenetek",
+        "Ünnepi frissítés",
+        "Kisebb frissítések",
+        "Mobilapp játékvezérlő",
+        "Paint Shop matricák",
+        "Mikulás mód",
+        "Biztonsági fejlesztések",
+        "Sebességprofilok",
+        "Spotify",
+        "Önvezetés indítása parkoló állapotból",
+        "Toybox hangeffektek",
+        "Kezelőfelület-fejlesztések",
+        "XL szövegméret"
+      ]
+    },
+    {
       "version": "2026.45.3.1",
       "datum": "2026-12-06",
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 55,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4029,
       "flotta_pct": 1.4,
       "rollout": {
-        "teljes": 4,
+        "teljes": 1,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -287,7 +438,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 1,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4031,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -307,13 +458,13 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 182,
-      "flotta_osszes": 4002,
-      "flotta_pct": 4.5,
+      "flotta_db": 260,
+      "flotta_osszes": 4029,
+      "flotta_pct": 6.5,
       "rollout": {
-        "teljes": 12,
+        "teljes": 80,
         "elérhető": 0,
-        "letöltés": 0,
+        "letöltés": 1,
         "telepítés": 0
       },
       "orszagok": [
@@ -511,23 +662,248 @@
       ]
     },
     {
-      "version": "2026.44.25.12",
-      "datum": "2026-12-23",
-      "fsd": "HW4 15.1.6",
+      "version": "2026.44.25.15",
+      "datum": "2026-12-26",
+      "fsd": "HW4 15.2",
       "fsd_hw3": null,
-      "fsd_hw4": "15.1.6",
-      "flotta_db": 102,
-      "flotta_osszes": 4002,
-      "flotta_pct": 2.5,
+      "fsd_hw4": "15.2",
+      "flotta_db": 8,
+      "flotta_osszes": 4029,
+      "flotta_pct": 0.2,
       "rollout": {
-        "teljes": 30,
-        "elérhető": 1,
+        "teljes": 2,
+        "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
       },
       "orszagok": [
         "USA",
         "Kanada"
+      ],
+      "features": [
+        {
+          "cim": "Bike Rack Mode",
+          "leiras": "With Bike Rack Mode, you can now engage FSD (Supervised) when a bike rack or similar hitch accessory is installed. When Bike Rack Mode is enabled, FSD (Supervised) pulls over near your destination and does not reverse. Autopark, Summon, and Backup chimes and warnings will be disabled.",
+          "cim_hu": "Kerékpártartó mód",
+          "leiras_hu": "A Kerékpártartó móddal mostantól bekapcsolhatod az FSD-t (Felügyelt), ha kerékpártartó vagy hasonló vonóhorgos kiegészítő van felszerelve. Ha a Kerékpártartó mód be van kapcsolva, az FSD (Felügyelt) a célállomás közelében félrehúzódik, és nem tolat. Az Autopark, a Summon és a tolatási hangjelzések és figyelmeztetések kikapcsolnak.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Disney+",
+          "leiras": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+          "cim_hu": "Disney+",
+          "leiras_hu": "Mostantól be tudsz jelentkezni a Disney+-ra a Tesla Theaterben. Parkoló állapotban a központi kijelzőn, a hátsó ülésen utazók pedig a hátsó kijelzőn nézhetik.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "FSD (Supervised) v15.2",
+          "leiras": "v15 upgrades every part of the end-to-end driving network. Includes:\n\n- Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and data efficiency, improving the critical intervention rate by 25x.\n- Introduced Tesla Reality View, replacing all of the explicit model signals into a single end-to-end visualization using less total compute.\n- Improved navigation by using an end-to-end learned model based on route preference data from the fleet.\n- Improved parking location selection by using personalized parking history, and the map will now display multiple parking options at your destination.\n- Improved driver monitoring by increasing vision-based attention monitoring availability with hats and sunglasses and decreasing strictness in higher speed driver profiles.\n- Improved detection of road signs, small animals, road debris, and chains.\n- Improved detection of potholes, road details, and avoidance of deep standing water.\n- Improved speed handling for each driver profile, school zones and speed limits, and inclement weather.\n- Improved Autoshift functionality by unifying with FSD-based gear predictions.\n- Added Home Garage to Arrival Options.",
+          "cim_hu": null,
+          "leiras_hu": "A v15 az end-to-end vezetési hálózat minden részét frissíti. Újdonságok:\n- Felújított látó-enkóder, amelyet az FSD, a Robotaxi és az Optimus közösen használ; több millió internetes videón tanítottuk a jobb általánosítás és adat-hatékonyság érdekében, ami 25-szörös javulást hozott a kritikus beavatkozási arányban.\n- Bevezettük a Tesla Reality View-t, amely az összes explicit modelljelet egyetlen end-to-end vizualizációba vonja össze, kevesebb számítási teljesítménnyel.\n- Javult a navigáció egy, a flotta útvonal-preferencia adatain tanult end-to-end modellel.\n- Javult a parkolóhely-választás személyre szabott parkolási előzményekkel, és a térkép mostantól több parkolási lehetőséget is mutat a célállomásnál.\n- Javult a vezetőfigyelés: kalapban és napszemüvegben is elérhetőbb a látásalapú figyelemfigyelés, és a nagyobb sebességű vezetői profilokban enyhébb a szigor.\n- Javult a közúti táblák, kis állatok, úttörmelékek és láncok észlelése.\n- Javult a kátyúk, útrészletek észlelése és a mély állóvíz elkerülése.\n- Javult a sebességkezelés vezetői profilonként, iskolai zónákban és sebességkorlátozásoknál, valamint zord időjárásban.\n- Javult az Autoshift funkció az FSD-alapú fokozat-előrejelzéssel egységesítve.\n- Az Érkezési opciók közé bekerült a Home Garage (otthoni garázs).",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Grok Bots",
+          "leiras": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates.",
+          "cim_hu": "Grok Botok",
+          "leiras_hu": "Ha vannak Grok Botjaid, mostantól közvetlenül beszélhetsz velük. Koppints egy bot ikonjára a státuszsávban, hogy visszatérj hozzá a frissítésekért.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Grok Text Messaging",
+          "leiras": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
+          "cim_hu": "Grok szöveges üzenetek",
+          "leiras_hu": "Kérd meg a Grokot, hogy olvassa fel és küldjön szöveges üzeneteket, ha a telefonod Bluetooth-on csatlakozik, és az Üzenetek szinkronizálása be van kapcsolva. A kormány hanggombját megnyomva beszélhetsz a Grokkal. Nyomd meg újra a bezáráshoz, vagy nyomd hosszan a mikrofon némításához. A Grok hangját egy kibővített kínálatból választhatod ki. A Grok nem tárolja az üzeneteid tartalmát, hacsak nem kapcsolod be a Beszélgetés-előzmények mentését.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "HBO Max",
+          "leiras": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+          "cim_hu": "HBO Max",
+          "leiras_hu": "Mostantól be tudsz jelentkezni az HBO Max-ra a Tesla Theaterben. Parkoló állapotban a központi kijelzőn, a hátsó ülésen utazók pedig a hátsó kijelzőn nézhetik.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Holiday Update",
+          "leiras": "Swipe up to see your new features in the 2026 Holiday Update.",
+          "cim_hu": "Ünnepi frissítés",
+          "leiras_hu": "Húzz felfelé, hogy lásd az új funkciókat a 2026-os ünnepi frissítésben.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Minor Updates",
+          "leiras": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination.\n- Controls Search. Search in Controls now shows apps in the top results.\n- Save Games to Profile. Chess, Backgammon, and 2048 now save your progress to your profile, so you can sign in to continue your game in any Tesla.\n- Dictation Language. Choose from more languages for keyboard dictation with the Dictation Language setting in Controls > Display.",
+          "cim_hu": "Kisebb frissítések",
+          "leiras_hu": "- Navigációs fejlesztések. Húzz jobbra egy legutóbbi helyen vagy útvonal-megállón, hogy a kedvencek közé tedd. Húzz balra egy helyen a törléshez, vagy egy megállón, hogy eltávolítsd, ha az útvonalad több megállót tartalmaz. Ha az útvonalad időzónát keresztez, az érkezési idő mostantól a célállomás helyi idejét mutatja.\n- Vezérlés-keresés. A Vezérlés menü keresője mostantól az alkalmazásokat is a találatok élén mutatja.\n- Játékok mentése a profilba. A Sakk, a Backgammon és a 2048 mostantól a profilodba menti az állást, így bármelyik Teslába bejelentkezve folytathatod.\n- Diktálás nyelve. A Vezérlés > Kijelző menüben a Diktálás nyelve beállítással több nyelvet választhatsz a billentyűzet diktálásához.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Mobile App Game Controller",
+          "leiras": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
+          "cim_hu": "Mobilapp játékvezérlő",
+          "leiras_hu": "Mostantól a telefonodat játékkontrollerként használhatod az Arcade-ben, a Mobile App 4.63.5-ös vagy újabb verziójával. Az app emellett médiaalkalmazások keresését és a bejelentkezést, valamint a 2026-os Tesla Passport összegzést is kínálja.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Paint Shop Decals",
+          "leiras": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later.",
+          "cim_hu": "Paint Shop matricák",
+          "leiras_hu": "A Paint Shopban mostantól van Matricák fül, ahol matricákat adhatsz hozzá és testre szabhatod a megjelenésüket a Tesládon parkoló állapotban. Saját terveket a Mobile App Creations > Decals menüjéből tölthetsz fel. 4.63.5-ös vagy újabb verzió szükséges.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Rear and Side Camera View",
+          "leiras": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the camera button on the steering wheel. Tap the rear camera view to add the side cameras. To show the rear camera automatically in Drive, set Rear View Camera to Auto. The tonneau cover must be closed.",
+          "cim_hu": "Hátsó és oldalsó kamera nézet",
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Roadster Stunt Arena",
+          "leiras": "Roadster Stunt Arena is now in Arcade. Hover with thrusters, ride walls, and jump over cars in the arena. Play using the touchscreen or a controller while your Tesla is in Park.",
+          "cim_hu": "Roadster Stunt Arena",
+          "leiras_hu": "A Roadster Stunt Arena mostantól elérhető az Arcade-ben. Repülj a tolórakétákkal, hajts a falakon, és ugorj át az autókon az arénában. Játssz az érintőképernyővel vagy kontrollerrel, amíg a Teslád parkoló állapotban van.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Santa Mode",
+          "leiras": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+          "cim_hu": "Mikulás mód",
+          "leiras_hu": "Hozd el az ünnepi hangulatot az új Mikulás móddal. A móka elkezdéséhez kapcsold be a Jingle All the Way-t, vagy egyszerűen mondd azt: „Ho Ho Ho”, majd koppints körbe a jeleneten, amíg a Teslád parkoló állapotban van. Kapcsold be a Spread Cheer-t, hogy ünnepi hangokkal köszöntsd az érkezőket. Élvezd az Elf Carnivalt, az új 2026-os ünnepi fény-show-t.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Seat, Steering, and Mirror Controls",
+          "leiras": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
+          "cim_hu": "Ülés, kormány és tükör vezérlése",
+          "leiras_hu": "Az első üléseket, a kormányoszlopot és az oldalsó tükröket mostantól a képernyőről is állíthatod az új Ülések, kormány és tükrök füleken.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Security Improvements",
+          "leiras": "This update includes important security fixes and improvements.",
+          "cim_hu": "Biztonsági fejlesztések",
+          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "SiriusXM",
+          "leiras": "The SiriusXM Sports section now shows live score updates while you listen to a game, and features a new layout.",
+          "cim_hu": "SiriusXM",
+          "leiras_hu": "A SiriusXM Sport szekció mostantól élő pontfrissítéseket mutat, miközben egy mérkőzést hallgatsz, és új elrendezést kapott.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Speed Camera Slowdown",
+          "leiras": "FSD (Supervised) can now slow down when it detects a speed camera. Press the accelerator or increase your speed profile to cancel the slowdown. If you cancel twice at the same camera, your Tesla saves that location and will not slow down there again.\n\nTo remove saved cameras, go to Controls > Service > Manage Saved Locations.",
+          "cim_hu": "Sebességmérőnél lassítás",
+          "leiras_hu": "Az FSD (Felügyelt) mostantól lassít, ha sebességmérő kamerát észlel. A gázpedál megnyomásával vagy a sebességprofil növelésével megszakíthatod a lassítást. Ha ugyanannál a kameránál kétszer megszakítod, a Teslád elmenti a helyet, és ott többé nem lassít.\n\nA mentett kamerák törléséhez menj a Vezérlés > Szerviz > Mentett helyek kezelése menübe.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Spotify",
+          "leiras": "Listen to music with AI DJ in Spotify, where available, and filter your Home page by media type.",
+          "cim_hu": "Spotify",
+          "leiras_hu": "Hallgass zenét AI DJ-vel a Spotifyban, ahol elérhető, és szűrd a főoldalt médiatípus szerint.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Start Self-Driving with Grok",
+          "leiras": "Ask Grok to \"Start Self-Driving\" or adjust your speed profile. Grok can also change your navigation route: you can say \"take the Page Mill exit\" or \"stay on Main Street,\" add a stop, or update your destination.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Tap to Go",
+          "leiras": "Tap anywhere in Reality View and FSD (Supervised) will follow: park in a specific parking spot, pull over at your preferred curbside, or navigate your way out of a garage.\n\nWhen your vehicle intends to park, a holographic car will show the exact parking location and which way it will face. Tap the holographic car to flip its orientation.\n\nAvailable below 15 mph (25 km/h) on roads with speed limits of 25 mph (40 km/h) or less.",
+          "cim_hu": null,
+          "leiras_hu": null,
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Tesla Reality View",
+          "leiras": "- New real-time generative driving visualization that continuously streams a view from an arbitrary virtual camera situated above your vehicle, enabling you to see and control what FSD is planning to do. \n- Select between fullscreen visualizations, maps or a split view - or choose quiet mode for a calming cabin experience.\n- Upcoming navigation turns display directly in the driving visualization.\n- Turn signals are quieter and fade out after a few clicks.",
+          "cim_hu": "Tesla Reality View",
+          "leiras_hu": "- Új, valós idejű generatív vezetési vizualizáció, amely folyamatosan egy tetszőleges virtuális kamerából sugároz képet a járműved fölött, így látod és irányíthatod, mit tervez az FSD.\n- Válthatsz teljes képernyős vizualizáció, térkép vagy osztott nézet között — vagy bekapcsolhatod a csendes módot a nyugodt utastér-élményért.\n- A következő navigációs kanyarok közvetlenül a vezetési vizualizációban jelennek meg.\n- Az irányjelzők halkabbak, és néhány villanás után elhalványulnak.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "TIDAL",
+          "leiras": "TIDAL has a redesigned app. Find personalized mixes on Home, and your playlists (now with folders), albums, artists, and songs in Collection. Enjoy gapless playback, and swipe right on a song to add it to your queue. Downloads now save to a USB drive formatted in your Tesla, and you can manage them in the Downloads tab. Music downloaded with the previous TIDAL app needs to be downloaded again. Requires a TIDAL subscription.",
+          "cim_hu": "TIDAL",
+          "leiras_hu": "A TIDAL újratervezett appot kapott. A főoldalon személyre szabott mixeket találsz, a Gyűjteményben pedig a lejátszási listáidat (mostantól mappákkal), albumokat, előadókat és dalokat. Élvezd a hézagmentes lejátszást, és húzz jobbra egy dalon, hogy a sor végére tedd. A letöltések mostantól a Teslában formázott USB-meghajtóra kerülnek, és a Letöltések fülön kezelheted őket. A korábbi TIDAL appal letöltött zenét újra le kell tölteni. TIDAL-előfizetés szükséges.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Toybox Sound Effects",
+          "leiras": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on.",
+          "cim_hu": "Toybox hangeffektek",
+          "leiras_hu": "Mostantól kikapcsolhatod a témázott hangeffekteket (például index- és zárhangok), miközben a Halloween mód, a Mikulás mód vagy a Tron mód be van kapcsolva.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "Turn Off Rear Display",
+          "leiras": "To turn off the rear display completely, tap Lock Rear Display, then tap the power button. The rear display shows a lock message, then turns off. It turns back on when you unlock it.",
+          "cim_hu": "Hátsó kijelző kikapcsolása",
+          "leiras_hu": "A hátsó kijelző teljes kikapcsolásához koppints a Hátsó kijelző zárolása elemre, majd a bekapcsológombra. A hátsó kijelző egy zárolási üzenetet mutat, majd kikapcsol. Feloldáskor ismét bekapcsol.",
+          "customer_version": "2026.44.25.15"
+        },
+        {
+          "cim": "XL Text Size",
+          "leiras": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English.",
+          "cim_hu": "XL szövegméret",
+          "leiras_hu": "Mostantól XL-re állíthatod a szövegméretet, ami a Nagy (Large) méretnél is nagyobb. Parkoló állapotban állíthatod át. Csak akkor elérhető, ha a képernyő nyelve angol.",
+          "customer_version": "2026.44.25.15"
+        }
+      ],
+      "feature_cimek": [
+        "Kerékpártartó mód",
+        "Disney+",
+        "FSD (Supervised) v15.2",
+        "Grok Botok",
+        "Grok szöveges üzenetek",
+        "HBO Max",
+        "Ünnepi frissítés",
+        "Kisebb frissítések",
+        "Mobilapp játékvezérlő",
+        "Paint Shop matricák",
+        "Hátsó és oldalsó kamera nézet",
+        "Roadster Stunt Arena",
+        "Mikulás mód",
+        "Ülés, kormány és tükör vezérlése",
+        "Biztonsági fejlesztések",
+        "SiriusXM",
+        "Sebességmérőnél lassítás",
+        "Spotify",
+        "Start Self-Driving with Grok",
+        "Tap to Go",
+        "Tesla Reality View",
+        "TIDAL",
+        "Toybox hangeffektek",
+        "Hátsó kijelző kikapcsolása",
+        "XL szövegméret"
+      ]
+    },
+    {
+      "version": "2026.44.25.12",
+      "datum": "2026-12-23",
+      "fsd": "HW4 15.1.6",
+      "fsd_hw3": null,
+      "fsd_hw4": "15.1.6",
+      "flotta_db": 344,
+      "flotta_osszes": 4029,
+      "flotta_pct": 8.5,
+      "rollout": {
+        "teljes": 451,
+        "elérhető": 6,
+        "letöltés": 10,
+        "telepítés": 4
+      },
+      "orszagok": [
+        "USA",
+        "Kanada",
+        "Puerto Rico"
       ],
       "features": [
         {
@@ -725,7 +1101,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.4",
       "flotta_db": 15,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4029,
       "flotta_pct": 0.4,
       "rollout": {
         "teljes": 1,
@@ -746,7 +1122,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4029,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -764,13 +1140,13 @@
       "fsd": "HW4 15.1.3",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.3",
-      "flotta_db": 761,
-      "flotta_osszes": 4002,
+      "flotta_db": 764,
+      "flotta_osszes": 4031,
       "flotta_pct": 19.0,
       "rollout": {
-        "teljes": 26,
+        "teljes": 9,
         "elérhető": 0,
-        "letöltés": 2,
+        "letöltés": 0,
         "telepítés": 0
       },
       "orszagok": [
@@ -975,11 +1351,11 @@
       "fsd": "HW4 15.1.2",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.2",
-      "flotta_db": 772,
-      "flotta_osszes": 4002,
-      "flotta_pct": 19.3,
+      "flotta_db": 773,
+      "flotta_osszes": 4029,
+      "flotta_pct": 19.2,
       "rollout": {
-        "teljes": 12,
+        "teljes": 11,
         "elérhető": 1,
         "letöltés": 1,
         "telepítés": 0
@@ -1187,7 +1563,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.1",
       "flotta_db": 17,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4029,
       "flotta_pct": 0.4,
       "rollout": {
         "teljes": 0,
@@ -1279,36 +1655,43 @@
     {
       "version": "2026.44.25.4",
       "datum": "2026-12-24",
-      "fsd": "HW4 14.3.13",
-      "fsd_hw3": null,
+      "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
+      "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 204,
-      "flotta_osszes": 4002,
-      "flotta_pct": 5.1,
+      "flotta_db": 389,
+      "flotta_osszes": 4031,
+      "flotta_pct": 9.7,
       "rollout": {
-        "teljes": 243,
-        "elérhető": 5,
-        "letöltés": 6,
-        "telepítés": 0
+        "teljes": 214,
+        "elérhető": 4,
+        "letöltés": 5,
+        "telepítés": 1
       },
       "orszagok": [
         "USA",
         "Egyesült Királyság",
         "Kanada",
         "Franciaország",
-        "Spanyolország",
         "Németország",
-        "Svájc",
-        "Lengyelország",
-        "Norvégia",
-        "Ausztria",
-        "Tajvan",
-        "Bulgaria",
-        "Ukrajna",
-        "Dánia",
-        "Magyarország",
-        "Egyesült Arab Emírségek",
+        "Spanyolország",
         "Hollandia",
+        "Dánia",
+        "Svájc",
+        "Ausztria",
+        "Olaszország",
+        "Lengyelország",
+        "Belgium",
+        "Norvégia",
+        "Ukrajna",
+        "Tajvan",
+        "Magyarország",
+        "Iceland",
+        "Törökország",
+        "Izrael",
+        "Thaiföld",
+        "Svédország",
+        "Bulgaria",
+        "Egyesült Arab Emírségek",
         "Írország",
         "Malajzia"
       ],
@@ -1391,6 +1774,13 @@
           "customer_version": "2026.44.25.4"
         },
         {
+          "cim": "Seat and Mirror Controls",
+          "leiras": "Seat and side mirror controls are redesigned with new on-screen directional pads for both front seats and on-screen touch pads to adjust each side mirror.",
+          "cim_hu": "Ülés- és tükörvezérlés",
+          "leiras_hu": "Az ülés- és oldalsó tükör vezérlése újratervezve: új képernyős iránygombok mindkét első üléshez, és érintőfelületek mindkét oldalsó tükörhöz.",
+          "customer_version": "2026.44.25.4"
+        },
+        {
           "cim": "Seat, Steering, and Mirror Controls",
           "leiras": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
           "cim_hu": "Ülés, kormány és tükör vezérlése",
@@ -1459,6 +1849,7 @@
         "Hátsó és oldalsó kamera nézet",
         "Roadster Stunt Arena",
         "Mikulás mód",
+        "Ülés- és tükörvezérlés",
         "Ülés, kormány és tükör vezérlése",
         "Biztonsági fejlesztések",
         "SiriusXM",
@@ -1475,11 +1866,11 @@
       "fsd": "HW4 14.3.13",
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
-      "flotta_db": 130,
-      "flotta_osszes": 4002,
-      "flotta_pct": 3.2,
+      "flotta_db": 132,
+      "flotta_osszes": 4031,
+      "flotta_pct": 3.3,
       "rollout": {
-        "teljes": 10,
+        "teljes": 6,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -1669,14 +2060,14 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 622,
-      "flotta_osszes": 4002,
+      "flotta_db": 625,
+      "flotta_osszes": 4031,
       "flotta_pct": 15.5,
       "rollout": {
-        "teljes": 44,
-        "elérhető": 2,
+        "teljes": 24,
+        "elérhető": 3,
         "letöltés": 1,
-        "telepítés": 2
+        "telepítés": 1
       },
       "orszagok": [
         "USA",
@@ -1685,36 +2076,36 @@
         "Franciaország",
         "Németország",
         "Svájc",
-        "Spanyolország",
         "Dánia",
+        "Spanyolország",
         "Ausztria",
         "Hollandia",
         "Dél-Korea",
-        "Lengyelország",
         "Belgium",
+        "Lengyelország",
         "Olaszország",
         "Tajvan",
+        "Japán",
+        "Csehország",
         "Svédország",
         "Norvégia",
-        "Csehország",
-        "Japán",
-        "Írország",
         "Magyarország",
+        "Írország",
         "Új-Zéland",
+        "Izrael",
+        "Szlovákia",
+        "Szingapúr",
+        "Portugal",
+        "Törökország",
+        "Malajzia",
+        "Fülöp-szigetek",
+        "Katar",
+        "Unknown",
+        "Thaiföld",
+        "Iceland",
         "Bulgaria",
         "Ukrajna",
-        "Mexikó",
-        "Thaiföld",
-        "Unknown",
-        "Katar",
-        "Izrael",
-        "Fülöp-szigetek",
-        "Malajzia",
-        "Iceland",
-        "Törökország",
-        "Portugal",
-        "Szingapúr",
-        "Szlovákia"
+        "Mexikó"
       ],
       "features": [
         {
@@ -1888,8 +2279,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 155,
-      "flotta_osszes": 4002,
-      "flotta_pct": 3.9,
+      "flotta_osszes": 4029,
+      "flotta_pct": 3.8,
       "rollout": {
         "teljes": 1,
         "elérhető": 0,
@@ -2094,10 +2485,10 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 509,
-      "flotta_osszes": 4002,
-      "flotta_pct": 12.7,
+      "flotta_osszes": 4029,
+      "flotta_pct": 12.6,
       "rollout": {
-        "teljes": 5,
+        "teljes": 4,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -2298,8 +2689,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 848,
-      "flotta_osszes": 4002,
-      "flotta_pct": 21.2,
+      "flotta_osszes": 4029,
+      "flotta_pct": 21.0,
       "rollout": {
         "teljes": 18,
         "elérhető": 3,
@@ -2367,7 +2758,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 132,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4029,
       "flotta_pct": 3.3,
       "rollout": {
         "teljes": 0,
@@ -2420,7 +2811,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 4002,
+      "flotta_osszes": 4029,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -2431,178 +2822,6 @@
       "orszagok": [],
       "features": [],
       "feature_cimek": []
-    },
-    {
-      "version": "2026.44.1",
-      "datum": "2026-11-17",
-      "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
-      "fsd_hw3": "14.3 Lite",
-      "fsd_hw4": "14.3.13",
-      "flotta_db": 542,
-      "flotta_osszes": 4002,
-      "flotta_pct": 13.5,
-      "rollout": {
-        "teljes": 6,
-        "elérhető": 1,
-        "letöltés": 1,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "USA",
-        "Egyesült Királyság",
-        "Kanada",
-        "Franciaország",
-        "Németország",
-        "Svájc",
-        "Dánia",
-        "Hollandia",
-        "Ausztria",
-        "Spanyolország",
-        "Norvégia",
-        "Tajvan",
-        "Belgium",
-        "Magyarország",
-        "Csehország",
-        "Lengyelország",
-        "Olaszország",
-        "Ukrajna",
-        "Svédország",
-        "Bulgaria",
-        "Törökország",
-        "Iceland",
-        "Mexikó",
-        "Szlovákia",
-        "Írország",
-        "Izrael",
-        "Malajzia",
-        "Lithuania",
-        "Hongkong",
-        "Portugal"
-      ],
-      "features": [
-        {
-          "cim": "Arrival Options",
-          "leiras": "- You can now select an arrival option such as Parking Lot, Street, Driveway, and Pull Over for Robotaxi-style drop offs. \n- Your preferences for arrival options and preferred parking positions are persisted for each destination.",
-          "cim_hu": "Érkezési opciók",
-          "leiras_hu": "Mostantól kiválaszthatod az érkezési opciót (például parkoló, utca, kocsifelhajtó vagy lehúzódás) a Robotaxi-stílusú kiszálláshoz.\n- Az érkezési opciókra és a preferált parkolási helyre vonatkozó beállításaid minden célállomásnál megjegyződnek.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "Charger Network View",
-          "leiras": "Charger pins on the map now cluster at normal zoom levels, showing network coverage as you zoom out.",
-          "cim_hu": "Töltőhálózat nézet",
-          "leiras_hu": "A töltőpont-jelölők a térképen normál nagyításnál mostantól csoportosulnak, így kifelé nagyítva látható a hálózat lefedettsége.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "FSD (Supervised) v14.3 Lite",
-          "leiras": "FSD (Supervised) v14.3 Lite includes:\n\n- Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that have been made to HW4 including Reinforcement Learning (RL) and offline models for HW3.\n- Improved both proactive and reactive responsiveness across a wide variety of categories including navigation handling, merges and forks, pedestrian interactions, traffic lights, and vehicle cut-in scenarios.\n- Improved general comfort in nominal scenarios through fewer false slowdowns, smoother steering and more consistent lane centering.\n- Introduced parking, unparking, and reversing capabilities.\n- Added Arrival Options for you to select where FSD should pull over or park: in a Parking Lot, on the Street, in a Driveway.\n- Speed Profiles are now available at all times, to further customize driving style preference.",
-          "cim_hu": "FSD (Felügyelt) v14.3 Lite",
-          "leiras_hu": "Az FSD (Felügyelt) v14.3 Lite újdonságai:\n- A HW4 V14 intelligenciáját átültettük a HW3-ba. Így a HW3 közvetlenül, a HW4 V14-et útmutatóként használva tanulja meg a helyzetek kezelését. Ez a folyamat felszabadítja a HW4-hez készült fejlesztéseket — köztük a megerősítéses tanulást (RL) és az offline modelleket — a HW3 számára.\n- Javult a proaktív és reaktív reagálókészség a helyzetek széles körében: navigációkezelés, sávváltás és elágazások, gyalogos-interakciók, jelzőlámpák és sávba beváltó (cut-in) helyzetek.\n- Javult az általános komfort a megszokott helyzetekben: kevesebb téves lassítás, simább kormányzás és egyenletesebb sávközépen tartás.\n- Új parkolási, kiparkolási és tolatási képességek.\n- Hozzáadtuk az érkezési opciókat, hogy kiválaszd, hol húzódjon félre vagy parkoljon az FSD: parkolóban, az utcán vagy kocsifelhajtón.\n- A sebességprofilok mostantól mindig elérhetők, hogy tovább finomíthasd a vezetési stílust.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "Full Self-Driving (Supervised)",
-          "leiras": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and objects, make left and right turns and park at your destination. \n\nYou and anyone you authorize must use additional caution and remain attentive. It does not make your vehicle autonomous. Do not become complacent. Full Self-Driving (Supervised) is enabled on your vehicle. To use the feature, press the Start Self-Driving button on the UI, or press the right scroll wheel button once. You can disable Full Self-Driving (Supervised) in Self-Driving Settings.",
-          "cim_hu": "FSD (Felügyelt)",
-          "leiras_hu": "Az FSD (Felügyelt) a felügyeleted mellett szinte bárhová elvezeti a Tesládat. Parkoló állapotból indul, sávot vált, kiválasztja az elágazásokat a navigációs útvonalat követve, kikerüli a többi járművet és akadályt, balra-jobbra kanyarodik, és leparkol a célállomásnál. Neked és mindenkinek, akit felhatalmazol, fokozott óvatossággal és figyelemmel kell lenned. Ez nem teszi önvezetővé az autót. Ne légy elbizakodott. Az FSD (Felügyelt) engedélyezve van a járműveden. A használathoz nyomd meg az Önvezetés indítása gombot a kijelzőn, vagy egyszer a jobb oldali görgőt. Az FSD-t (Felügyelt) az Önvezetés beállításaiban kapcsolhatod ki.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "Security Improvements",
-          "leiras": "This update includes important security fixes and improvements.",
-          "cim_hu": "Biztonsági fejlesztések",
-          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "Speed Profiles",
-          "leiras": "FSD (Supervised) will now determine the appropriate speed based on a mix of driver profile, speed limit, and surrounding traffic. \n- Introduced new Speed Profile SLOTH, which comes with lower speeds & more conservative lane selection than CHILL. \n- Driver profile now has a stronger impact on behavior. The more assertive the profile, the higher the max speed.\n- Right scroll-wheel up/down now adjusts Speed Profile setting rather than your precise max speed offset selection in mph/kph.",
-          "cim_hu": "Sebességprofilok",
-          "leiras_hu": "Az FSD (Felügyelt) mostantól a vezetői profil, a sebességkorlát és a környező forgalom alapján határozza meg a megfelelő sebességet.\n- Új SLOTH sebességprofil: alacsonyabb sebességek és konzervatívabb sávválasztás, mint a CHILL.\n- A vezetői profil mostantól erősebben befolyásolja a viselkedést: minél magabiztosabb a profil, annál nagyobb a maximális sebesség.\n- A jobb oldali görgő fel/le mostantól a sebességprofilt állítja, nem pedig a pontos maximális sebesség-eltolást mph/km/h-ban.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "Start Self-Driving from Park",
-          "leiras": "A button will appear on the screen when driver requirements are met. Driver requirements include (but are not limited to):\n- Driver is seated in driver's seat\n- Driver is buckled\n- Cabin Camera is unobstructed\n\nBrake Confirm requires the driver to press and release the brake pedal before FSD (Supervised) can be activated. When Brake Confirm is disabled, pressing the button will allow Self-Driving to apply the brakes and engage FSD (Supervised). You can enable Brake Confirm in Self-Driving > Brake Confirm.\n\nThis feature does not make your vehicle autonomous and you must remain attentive and be ready to take over at any time. Only a licensed driver authorized to operate the vehicle should be allowed access to the driver's seat position any time the vehicle is not in Theater or Arcade modes.",
-          "cim_hu": "Önvezetés indítása parkoló állapotból",
-          "leiras_hu": "A gomb akkor jelenik meg a képernyőn, ha a vezetőre vonatkozó feltételek teljesülnek. A feltételek (többek között):\n- A vezető a vezetőülésben ül\n- A vezető be van kötve\n- Az utastéri kamera látóterét semmi nem takarja\n\nA Fék-visszaigazolás megköveteli, hogy a vezető megnyomja és elengedje a fékpedált, mielőtt az FSD (Felügyelt) aktiválható. Ha a Fék-visszaigazolás ki van kapcsolva, a gomb megnyomásával az önvezetés fékezhet és aktiválhatja az FSD-t (Felügyelt). A Fék-visszaigazolást az Önvezetés > Fék-visszaigazolás menüben kapcsolhatod be.\n\nEz a funkció nem teszi önvezetővé az autót, és folyamatosan figyelned kell, készen arra, hogy bármikor átvedd az irányítást. Csak a jármű vezetésére jogosult, érvényes jogosítvánnyal rendelkező személy foglalhatja el a vezetőülést, amíg a jármű nincs Színház vagy Játéktermi módban.",
-          "customer_version": "2026.44.1"
-        },
-        {
-          "cim": "UI Improvements",
-          "leiras": "Adjust settings like the Speed Profile and Arrival Options directly from the Self-Driving visualization on the center display.",
-          "cim_hu": "Kezelőfelület-fejlesztések",
-          "leiras_hu": "Állítsd be a sebességprofilt és az érkezési opciókat közvetlenül a központi kijelző önvezetés-vizualizációjából.",
-          "customer_version": "2026.44.1"
-        }
-      ],
-      "feature_cimek": [
-        "Érkezési opciók",
-        "Töltőhálózat nézet",
-        "FSD (Felügyelt) v14.3 Lite",
-        "FSD (Felügyelt)",
-        "Biztonsági fejlesztések",
-        "Sebességprofilok",
-        "Önvezetés indítása parkoló állapotból",
-        "Kezelőfelület-fejlesztések"
-      ]
-    },
-    {
-      "version": "2026.39.100",
-      "datum": "2026-11-11",
-      "fsd": null,
-      "fsd_hw3": null,
-      "fsd_hw4": null,
-      "flotta_db": 51,
-      "flotta_osszes": 4002,
-      "flotta_pct": 1.3,
-      "rollout": {
-        "teljes": 1,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [
-        "Hollandia",
-        "Csehország",
-        "Dánia",
-        "Belgium",
-        "Olaszország",
-        "Lithuania",
-        "Szlovákia",
-        "Finnország",
-        "Estonia",
-        "Slovenia"
-      ],
-      "features": [
-        {
-          "cim": "FSD (Supervised) Naming Update",
-          "leiras": "This change only updates the name of certain features and text in your vehicle, and does not change the way your features behave.",
-          "cim_hu": "FSD (Felügyelt) elnevezés-frissítés",
-          "leiras_hu": "Ez a változás csak bizonyos funkciók és szövegek elnevezését frissíti az autódban, a funkciók működését nem változtatja meg.",
-          "customer_version": "2026.39.100"
-        },
-        {
-          "cim": "Minor Fixes",
-          "leiras": "This release contains minor fixes and improvements",
-          "cim_hu": "Kisebb javítások",
-          "leiras_hu": "Ez a kiadás kisebb javításokat és fejlesztéseket tartalmaz.",
-          "customer_version": "2026.39.100"
-        },
-        {
-          "cim": "Tesla Assisted Driving",
-          "leiras": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and objects, make left and right turns and stop at your destination. You and anyone you authorize must use additional caution and remain attentive. It does not make your vehicle autonomous. Do not become complacent.  \n\nTesla Assisted Driving is enabled on your vehicle. To use the feature, first watch the tutorial and take the quiz, available in the Assisted Driving App or in Control > Assisted Driving. Then press the Start Assisted Driving button on the UI, or press the right scroll wheel button once. You can disable Tesla Assisted Driving in Assisted Driving Settings.",
-          "cim_hu": "Tesla Asszisztált Vezetés",
-          "leiras_hu": "A Tesla Asszisztált Vezetés a felügyeleted mellett szinte bárhová elvezeti a Tesládat. Parkoló állapotból indul, sávot vált, kiválasztja az elágazásokat a navigációs útvonalat követve, kikerüli a többi járművet és akadályt, balra-jobbra kanyarodik, és megáll a célállomásnál. Neked és mindenkinek, akit felhatalmazol, fokozott óvatossággal és figyelemmel kell lenned. Ez nem teszi önvezetővé az autót. Ne légy elbizakodott. A Tesla Asszisztált Vezetés engedélyezve van a járműveden. A használathoz először nézd meg az oktatóanyagot és töltsd ki a kvízt (az Asszisztált Vezetés alkalmazásban vagy a Vezérlés > Asszisztált Vezetés menüben). Ezután nyomd meg az Asszisztált Vezetés indítása gombot a kijelzőn, vagy egyszer a jobb oldali görgőt. A Tesla Asszisztált Vezetést az Asszisztált Vezetés beállításaiban kapcsolhatod ki.",
-          "customer_version": "2026.39.100"
-        }
-      ],
-      "feature_cimek": [
-        "FSD (Felügyelt) elnevezés-frissítés",
-        "Kisebb javítások",
-        "Tesla Asszisztált Vezetés"
-      ]
     }
   ]
 }
