@@ -11,7 +11,7 @@
     "fsd_hw3": null,
     "fsd_hw4": null,
     "flotta_db": 1,
-    "flotta_osszes": 4191,
+    "flotta_osszes": 4230,
     "flotta_pct": 0.0,
     "rollout": {
       "teljes": 0,
@@ -37,16 +37,190 @@
   },
   "verziok": [
     {
+      "version": "2026.45.100.1",
+      "datum": "2026-12-29",
+      "fsd": null,
+      "fsd_hw3": null,
+      "fsd_hw4": null,
+      "flotta_db": 23,
+      "flotta_osszes": 4230,
+      "flotta_pct": 0.5,
+      "rollout": {
+        "teljes": 58,
+        "elérhető": 2,
+        "letöltés": 0,
+        "telepítés": 1
+      },
+      "orszagok": [
+        "Németország",
+        "Csehország",
+        "Hollandia",
+        "Svájc",
+        "Olaszország",
+        "Dánia",
+        "Szlovákia",
+        "Belgium"
+      ],
+      "features": [
+        {
+          "cim": "Disney+",
+          "leiras": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+          "cim_hu": "Disney+",
+          "leiras_hu": "Mostantól be tudsz jelentkezni a Disney+-ra a Tesla Theaterben. Parkoló állapotban a központi kijelzőn, a hátsó ülésen utazók pedig a hátsó kijelzőn nézhetik.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Grok Bots",
+          "leiras": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates.",
+          "cim_hu": "Grok Botok",
+          "leiras_hu": "Ha vannak Grok Botjaid, mostantól közvetlenül beszélhetsz velük. Koppints egy bot ikonjára a státuszsávban, hogy visszatérj hozzá a frissítésekért.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Grok Text Messaging",
+          "leiras": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
+          "cim_hu": "Grok szöveges üzenetek",
+          "leiras_hu": "Kérd meg a Grokot, hogy olvassa fel és küldjön szöveges üzeneteket, ha a telefonod Bluetooth-on csatlakozik, és az Üzenetek szinkronizálása be van kapcsolva. A kormány hanggombját megnyomva beszélhetsz a Grokkal. Nyomd meg újra a bezáráshoz, vagy nyomd hosszan a mikrofon némításához. A Grok hangját egy kibővített kínálatból választhatod ki. A Grok nem tárolja az üzeneteid tartalmát, hacsak nem kapcsolod be a Beszélgetés-előzmények mentését.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Holiday Update",
+          "leiras": "Swipe up to see your new features in the 2026 Holiday Update.",
+          "cim_hu": "Ünnepi frissítés",
+          "leiras_hu": "Húzz felfelé, hogy lásd az új funkciókat a 2026-os ünnepi frissítésben.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Minor Updates",
+          "leiras": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination.\n- Controls Search. Search in Controls now shows apps in the top results.\n- Save Games to Profile. Chess, Backgammon, and 2048 now save your progress to your profile, so you can sign in to continue your game in any Tesla.\n- Dictation Language. Choose from more languages for keyboard dictation with the Dictation Language setting in Controls > Display.\n- Estimated Battery Range Update. Your estimated battery range now incorporates additional characteristics related to battery aging over time.",
+          "cim_hu": "Kisebb frissítések",
+          "leiras_hu": null,
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Mobile App Game Controller",
+          "leiras": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
+          "cim_hu": "Mobilapp játékvezérlő",
+          "leiras_hu": "Mostantól a telefonodat játékkontrollerként használhatod az Arcade-ben, a Mobile App 4.63.5-ös vagy újabb verziójával. Az app emellett médiaalkalmazások keresését és a bejelentkezést, valamint a 2026-os Tesla Passport összegzést is kínálja.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Paint Shop Decals",
+          "leiras": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later.",
+          "cim_hu": "Paint Shop matricák",
+          "leiras_hu": "A Paint Shopban mostantól van Matricák fül, ahol matricákat adhatsz hozzá és testre szabhatod a megjelenésüket a Tesládon parkoló állapotban. Saját terveket a Mobile App Creations > Decals menüjéből tölthetsz fel. 4.63.5-ös vagy újabb verzió szükséges.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Rear and Side Camera View",
+          "leiras": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the rear-facing camera button on the steering wheel. Tap the rear camera view to add the side cameras. To show the rear camera automatically in Drive, set Rear View Camera to Auto.",
+          "cim_hu": "Hátsó és oldalsó kamera nézet",
+          "leiras_hu": "A hátsó kamera nézet megjelenítéséhez vezetés közben húzz le a képernyő tetejéről, vagy nyomd hosszan a kormány hátsó kamera gombját. Koppints a hátsó kamera nézetre az oldalsó kamerák hozzáadásához. A hátsó kamera automatikus megjelenítéséhez vezetés közben állítsd a Hátsó kamera beállítást Auto-ra.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Roadster Stunt Arena",
+          "leiras": "Roadster Stunt Arena is now in Arcade. Hover with thrusters, ride walls, and jump over cars in the arena. Play using the touchscreen or a controller while your Tesla is in Park.",
+          "cim_hu": "Roadster Stunt Arena",
+          "leiras_hu": "A Roadster Stunt Arena mostantól elérhető az Arcade-ben. Repülj a tolórakétákkal, hajts a falakon, és ugorj át az autókon az arénában. Játssz az érintőképernyővel vagy kontrollerrel, amíg a Teslád parkoló állapotban van.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Santa Mode",
+          "leiras": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+          "cim_hu": "Mikulás mód",
+          "leiras_hu": "Hozd el az ünnepi hangulatot az új Mikulás móddal. A móka elkezdéséhez kapcsold be a Jingle All the Way-t, vagy egyszerűen mondd azt: „Ho Ho Ho”, majd koppints körbe a jeleneten, amíg a Teslád parkoló állapotban van. Kapcsold be a Spread Cheer-t, hogy ünnepi hangokkal köszöntsd az érkezőket. Élvezd az Elf Carnivalt, az új 2026-os ünnepi fény-show-t.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Seat, Steering, and Mirror Controls",
+          "leiras": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
+          "cim_hu": "Ülés, kormány és tükör vezérlése",
+          "leiras_hu": "Az első üléseket, a kormányoszlopot és az oldalsó tükröket mostantól a képernyőről is állíthatod az új Ülések, kormány és tükrök füleken.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Security Improvements",
+          "leiras": "This update includes important security fixes and improvements.",
+          "cim_hu": "Biztonsági fejlesztések",
+          "leiras_hu": "Ez a frissítés fontos biztonsági javításokat és fejlesztéseket tartalmaz.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Spotify",
+          "leiras": "Listen to music with AI DJ in Spotify, where available, and filter your Home page by media type.",
+          "cim_hu": "Spotify",
+          "leiras_hu": "Hallgass zenét AI DJ-vel a Spotifyban, ahol elérhető, és szűrd a főoldalt médiatípus szerint.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Tesla Assisted Driving",
+          "leiras": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and objects, make left and right turns and stop at your destination. You and anyone you authorize must use additional caution and remain attentive. It does not make your vehicle autonomous. Do not become complacent.  \n\nTesla Assisted Driving is enabled on your vehicle. To use the feature, first watch the tutorial and take the quiz, available in the Assisted Driving App or in Control > Assisted Driving. Then press the Start Assisted Driving button on the UI, or press the right scroll wheel button once. You can disable Tesla Assisted Driving in Assisted Driving Settings.",
+          "cim_hu": "Tesla Asszisztált Vezetés",
+          "leiras_hu": "A Tesla Asszisztált Vezetés a felügyeleted mellett szinte bárhová elvezeti a Tesládat. Parkoló állapotból indul, sávot vált, kiválasztja az elágazásokat a navigációs útvonalat követve, kikerüli a többi járművet és akadályt, balra-jobbra kanyarodik, és megáll a célállomásnál. Neked és mindenkinek, akit felhatalmazol, fokozott óvatossággal és figyelemmel kell lenned. Ez nem teszi önvezetővé az autót. Ne légy elbizakodott. A Tesla Asszisztált Vezetés engedélyezve van a járműveden. A használathoz először nézd meg az oktatóanyagot és töltsd ki a kvízt (az Asszisztált Vezetés alkalmazásban vagy a Vezérlés > Asszisztált Vezetés menüben). Ezután nyomd meg az Asszisztált Vezetés indítása gombot a kijelzőn, vagy egyszer a jobb oldali görgőt. A Tesla Asszisztált Vezetést az Asszisztált Vezetés beállításaiban kapcsolhatod ki.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "TIDAL",
+          "leiras": "TIDAL has a redesigned app. Find personalized mixes on Home, and your playlists (now with folders), albums, artists, and songs in Collection. Enjoy gapless playback, and swipe right on a song to add it to your queue. Downloads now save to a USB drive formatted in your Tesla, and you can manage them in the Downloads tab. Music downloaded with the previous TIDAL app needs to be downloaded again. Requires a TIDAL subscription.",
+          "cim_hu": "TIDAL",
+          "leiras_hu": "A TIDAL újratervezett appot kapott. A főoldalon személyre szabott mixeket találsz, a Gyűjteményben pedig a lejátszási listáidat (mostantól mappákkal), albumokat, előadókat és dalokat. Élvezd a hézagmentes lejátszást, és húzz jobbra egy dalon, hogy a sor végére tedd. A letöltések mostantól a Teslában formázott USB-meghajtóra kerülnek, és a Letöltések fülön kezelheted őket. A korábbi TIDAL appal letöltött zenét újra le kell tölteni. TIDAL-előfizetés szükséges.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Toybox Sound Effects",
+          "leiras": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on.",
+          "cim_hu": "Toybox hangeffektek",
+          "leiras_hu": "Mostantól kikapcsolhatod a témázott hangeffekteket (például index- és zárhangok), miközben a Halloween mód, a Mikulás mód vagy a Tron mód be van kapcsolva.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "Turn Off Rear Display",
+          "leiras": "To turn off the rear display completely, tap Lock Rear Display, then tap the power button. The rear display shows a lock message, then turns off. It turns back on when you unlock it.",
+          "cim_hu": "Hátsó kijelző kikapcsolása",
+          "leiras_hu": "A hátsó kijelző teljes kikapcsolásához koppints a Hátsó kijelző zárolása elemre, majd a bekapcsológombra. A hátsó kijelző egy zárolási üzenetet mutat, majd kikapcsol. Feloldáskor ismét bekapcsol.",
+          "customer_version": "2026.45.100.1"
+        },
+        {
+          "cim": "XL Text Size",
+          "leiras": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English.",
+          "cim_hu": "XL szövegméret",
+          "leiras_hu": "Mostantól XL-re állíthatod a szövegméretet, ami a Nagy (Large) méretnél is nagyobb. Parkoló állapotban állíthatod át. Csak akkor elérhető, ha a képernyő nyelve angol.",
+          "customer_version": "2026.45.100.1"
+        }
+      ],
+      "feature_cimek": [
+        "Disney+",
+        "Grok Botok",
+        "Grok szöveges üzenetek",
+        "Ünnepi frissítés",
+        "Kisebb frissítések",
+        "Mobilapp játékvezérlő",
+        "Paint Shop matricák",
+        "Hátsó és oldalsó kamera nézet",
+        "Roadster Stunt Arena",
+        "Mikulás mód",
+        "Ülés, kormány és tükör vezérlése",
+        "Biztonsági fejlesztések",
+        "Spotify",
+        "Tesla Asszisztált Vezetés",
+        "TIDAL",
+        "Toybox hangeffektek",
+        "Hátsó kijelző kikapcsolása",
+        "XL szövegméret"
+      ]
+    },
+    {
       "version": "2026.45.100",
       "datum": "2026-12-23",
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 91,
-      "flotta_osszes": 4191,
+      "flotta_db": 95,
+      "flotta_osszes": 4230,
       "flotta_pct": 2.2,
       "rollout": {
-        "teljes": 11,
+        "teljes": 6,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 1
@@ -232,12 +406,12 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 4,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 0.1,
       "rollout": {
-        "teljes": 1,
+        "teljes": 0,
         "elérhető": 0,
-        "letöltés": 1,
+        "letöltés": 0,
         "telepítés": 0
       },
       "orszagok": [
@@ -383,7 +557,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 55,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 1.3,
       "rollout": {
         "teljes": 1,
@@ -440,7 +614,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 1,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -460,11 +634,11 @@
       "fsd": null,
       "fsd_hw3": null,
       "fsd_hw4": null,
-      "flotta_db": 336,
-      "flotta_osszes": 4191,
+      "flotta_db": 340,
+      "flotta_osszes": 4230,
       "flotta_pct": 8.0,
       "rollout": {
-        "teljes": 32,
+        "teljes": 28,
         "elérhető": 0,
         "letöltés": 1,
         "telepítés": 1
@@ -669,19 +843,20 @@
       "fsd": "HW4 15.2",
       "fsd_hw3": null,
       "fsd_hw4": "15.2",
-      "flotta_db": 324,
-      "flotta_osszes": 4191,
-      "flotta_pct": 7.7,
+      "flotta_db": 592,
+      "flotta_osszes": 4230,
+      "flotta_pct": 14.0,
       "rollout": {
-        "teljes": 76,
-        "elérhető": 0,
-        "letöltés": 3,
+        "teljes": 99,
+        "elérhető": 2,
+        "letöltés": 5,
         "telepítés": 1
       },
       "orszagok": [
         "USA",
         "Kanada",
-        "Unknown"
+        "Unknown",
+        "Mexikó"
       ],
       "features": [
         {
@@ -894,14 +1069,14 @@
       "fsd": "HW4 15.1.6",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.6",
-      "flotta_db": 822,
-      "flotta_osszes": 4191,
-      "flotta_pct": 19.6,
+      "flotta_db": 834,
+      "flotta_osszes": 4230,
+      "flotta_pct": 19.7,
       "rollout": {
-        "teljes": 28,
+        "teljes": 8,
         "elérhető": 1,
         "letöltés": 2,
-        "telepítés": 1
+        "telepítés": 0
       },
       "orszagok": [
         "USA",
@@ -1105,7 +1280,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.4",
       "flotta_db": 16,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 0.4,
       "rollout": {
         "teljes": 0,
@@ -1126,7 +1301,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 0,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 0.0,
       "rollout": {
         "teljes": 0,
@@ -1144,9 +1319,9 @@
       "fsd": "HW4 15.1.3",
       "fsd_hw3": null,
       "fsd_hw4": "15.1.3",
-      "flotta_db": 766,
-      "flotta_osszes": 4191,
-      "flotta_pct": 18.3,
+      "flotta_db": 765,
+      "flotta_osszes": 4230,
+      "flotta_pct": 18.1,
       "rollout": {
         "teljes": 4,
         "elérhető": 0,
@@ -1356,8 +1531,8 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.2",
       "flotta_db": 774,
-      "flotta_osszes": 4191,
-      "flotta_pct": 18.5,
+      "flotta_osszes": 4230,
+      "flotta_pct": 18.3,
       "rollout": {
         "teljes": 10,
         "elérhető": 1,
@@ -1567,7 +1742,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "15.1.1",
       "flotta_db": 17,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 0.4,
       "rollout": {
         "teljes": 0,
@@ -1662,13 +1837,13 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 573,
-      "flotta_osszes": 4191,
-      "flotta_pct": 13.7,
+      "flotta_db": 583,
+      "flotta_osszes": 4230,
+      "flotta_pct": 13.8,
       "rollout": {
-        "teljes": 87,
+        "teljes": 79,
         "elérhető": 2,
-        "letöltés": 3,
+        "letöltés": 2,
         "telepítés": 0
       },
       "orszagok": [
@@ -1677,9 +1852,9 @@
         "Kanada",
         "Franciaország",
         "Németország",
-        "Spanyolország",
-        "Hollandia",
         "Dánia",
+        "Hollandia",
+        "Spanyolország",
         "Ausztria",
         "Belgium",
         "Svájc",
@@ -1877,7 +2052,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 134,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 3.2,
       "rollout": {
         "teljes": 4,
@@ -2070,11 +2245,11 @@
       "fsd": "HW4 14.3.13 · HW3 14.3 Lite",
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
-      "flotta_db": 628,
-      "flotta_osszes": 4191,
-      "flotta_pct": 15.0,
+      "flotta_db": 629,
+      "flotta_osszes": 4230,
+      "flotta_pct": 14.9,
       "rollout": {
-        "teljes": 15,
+        "teljes": 13,
         "elérhető": 3,
         "letöltés": 1,
         "telepítés": 1
@@ -2289,7 +2464,7 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 155,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 3.7,
       "rollout": {
         "teljes": 1,
@@ -2495,10 +2670,10 @@
       "fsd_hw3": null,
       "fsd_hw4": "14.3.13",
       "flotta_db": 509,
-      "flotta_osszes": 4191,
-      "flotta_pct": 12.1,
+      "flotta_osszes": 4230,
+      "flotta_pct": 12.0,
       "rollout": {
-        "teljes": 4,
+        "teljes": 5,
         "elérhető": 0,
         "letöltés": 0,
         "telepítés": 0
@@ -2699,8 +2874,8 @@
       "fsd_hw3": "14.3 Lite",
       "fsd_hw4": "14.3.13",
       "flotta_db": 848,
-      "flotta_osszes": 4191,
-      "flotta_pct": 20.2,
+      "flotta_osszes": 4230,
+      "flotta_pct": 20.0,
       "rollout": {
         "teljes": 18,
         "elérhető": 3,
@@ -2768,7 +2943,7 @@
       "fsd_hw3": null,
       "fsd_hw4": null,
       "flotta_db": 132,
-      "flotta_osszes": 4191,
+      "flotta_osszes": 4230,
       "flotta_pct": 3.1,
       "rollout": {
         "teljes": 0,
@@ -2813,25 +2988,6 @@
       "feature_cimek": [
         "Kisebb javítások"
       ]
-    },
-    {
-      "version": "2026.44.2",
-      "datum": "2026-12-11",
-      "fsd": null,
-      "fsd_hw3": null,
-      "fsd_hw4": null,
-      "flotta_db": 0,
-      "flotta_osszes": 4191,
-      "flotta_pct": 0.0,
-      "rollout": {
-        "teljes": 0,
-        "elérhető": 0,
-        "letöltés": 0,
-        "telepítés": 0
-      },
-      "orszagok": [],
-      "features": [],
-      "feature_cimek": []
     }
   ]
 }
